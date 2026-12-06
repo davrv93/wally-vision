@@ -1,0 +1,7238 @@
+{
+  "summary": {
+    "schema": "wallyvision.benchmark.v1",
+    "label": "Benchmark oficial v3 · DINOv2 disponible",
+    "created_at": "2026-11-25T22:27:37-0500",
+    "config": {
+      "engines": [
+        "exhaustive",
+        "appearance",
+        "geometry",
+        "bioinspired"
+      ],
+      "distractor_counts": [
+        100,
+        500,
+        1000,
+        3000
+      ],
+      "seeds": [
+        1101,
+        2202,
+        3303,
+        4404
+      ],
+      "width": 960,
+      "height": 600,
+      "reps": 1,
+      "cache_modes": [
+        "cold",
+        "warm"
+      ],
+      "threshold": 0.4,
+      "include_calibration": true,
+      "absent_fraction": 0.15,
+      "params": {
+        "analysis_width": 1100,
+        "threshold": 0.4,
+        "max_results": 8,
+        "nms_iou": 0.3,
+        "exhaustive": {
+          "scales": 7,
+          "scale_min": 0.55,
+          "scale_max": 1.55,
+          "stride": 7,
+          "nms_iou": 0.3,
+          "preprocessing": "color"
+        },
+        "appearance": {
+          "scales": 5,
+          "scale_min": 0.55,
+          "scale_max": 1.45,
+          "stride": 11,
+          "nms_iou": 0.3,
+          "color_weight": 0.38,
+          "texture_weight": 0.34,
+          "shape_weight": 0.28
+        },
+        "geometry": {
+          "descriptor": "sift",
+          "max_features": 3000,
+          "ratio": 0.85,
+          "min_matches": 6,
+          "ransac_px": 5.0,
+          "nms_iou": 0.35
+        },
+        "embeddings": {
+          "grid_x": 8,
+          "grid_y": 6,
+          "scales": 3,
+          "scale_min": 0.7,
+          "scale_max": 1.35,
+          "nms_iou": 0.3,
+          "batch_size": 8
+        },
+        "bioinspired": {
+          "initial_grid_x": 5,
+          "initial_grid_y": 4,
+          "max_depth": 3,
+          "min_side": 34,
+          "exploration": 0.12,
+          "verify_threshold": 0.5,
+          "verify_budget": 14,
+          "split_threshold": 0.3,
+          "ior_strength": 0.25,
+          "ior_radius": 0.08,
+          "resize_width": 640,
+          "nms_iou": 0.3,
+          "region_budget": 140,
+          "time_budget_ms": 15000,
+          "semantic_budget": 10,
+          "min_template_ncc": 0.32,
+          "min_descriptor": 0.55,
+          "seed": 7,
+          "ablation": "all"
+        },
+        "weights": {
+          "color": 0.3,
+          "texture": 0.22,
+          "shape": 0.16,
+          "semantic": 0.24,
+          "visited": 0.18
+        },
+        "cache_mode": "warm"
+      },
+      "label": "Benchmark oficial v3 · DINOv2 disponible"
+    },
+    "n_scenes": 16,
+    "n_runs": 128,
+    "n_errors": 0,
+    "elapsed_seconds": 227.89,
+    "overall": {
+      "images": 128,
+      "positive_images": 112,
+      "absent_images": 16,
+      "tp": 50,
+      "fp": 64,
+      "fn": 62,
+      "precision": 0.4386,
+      "recall": 0.44643,
+      "f1": 0.44248,
+      "mean_iou_matched": 0.76512,
+      "average_precision": 0.35805,
+      "mAP": null,
+      "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+      "false_positive_rate": 0.49231,
+      "latency_ms": {
+        "n": 128,
+        "median_ms": 316.254,
+        "p95_ms": 1670.49,
+        "std_ms": 556.822,
+        "mean_ms": 542.867,
+        "min_ms": 49.98,
+        "max_ms": 1970.405
+      },
+      "resources": {
+        "regions_median": 8048.0,
+        "pixels_median": 1728000.0,
+        "comparisons_median": 14214592.0,
+        "memory_mb_median": 496.44,
+        "feature_ms_median": 41.179,
+        "inference_ms_median": 207.322
+      }
+    },
+    "by_engine": {
+      "exhaustive": {
+        "label": "A · Exhaustiva multiescala",
+        "combined": {
+          "images": 32,
+          "positive_images": 28,
+          "absent_images": 4,
+          "tp": 8,
+          "fp": 0,
+          "fn": 20,
+          "precision": 1.0,
+          "recall": 0.28571,
+          "f1": 0.44444,
+          "mean_iou_matched": 0.79328,
+          "average_precision": 0.28571,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 32,
+            "median_ms": 280.812,
+            "p95_ms": 282.944,
+            "std_ms": 1.441,
+            "mean_ms": 281.066,
+            "min_ms": 279.124,
+            "max_ms": 284.545
+          },
+          "resources": {
+            "regions_median": 53901.0,
+            "pixels_median": 4032000.0,
+            "comparisons_median": 3069874722.0,
+            "memory_mb_median": 505.96,
+            "feature_ms_median": 0.316,
+            "inference_ms_median": 275.061
+          }
+        },
+        "calibration": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.42857,
+          "f1": 0.6,
+          "mean_iou_matched": 0.80214,
+          "average_precision": 0.42857,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 280.501,
+            "p95_ms": 283.33,
+            "std_ms": 1.62,
+            "mean_ms": 280.985,
+            "min_ms": 279.124,
+            "max_ms": 284.545
+          },
+          "resources": {
+            "regions_median": 53901.0,
+            "pixels_median": 4032000.0,
+            "comparisons_median": 3069874722.0,
+            "memory_mb_median": 505.96,
+            "feature_ms_median": 0.315,
+            "inference_ms_median": 274.991
+          }
+        },
+        "evaluation": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.14286,
+          "f1": 0.25,
+          "mean_iou_matched": 0.76671,
+          "average_precision": 0.14286,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 280.945,
+            "p95_ms": 282.909,
+            "std_ms": 1.285,
+            "mean_ms": 281.147,
+            "min_ms": 279.261,
+            "max_ms": 282.968
+          },
+          "resources": {
+            "regions_median": 53901.0,
+            "pixels_median": 4032000.0,
+            "comparisons_median": 3069874722.0,
+            "memory_mb_median": 505.97,
+            "feature_ms_median": 0.316,
+            "inference_ms_median": 275.061
+          }
+        },
+        "errors": 0,
+        "cache": {
+          "warm": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 4,
+              "fp": 0,
+              "fn": 10,
+              "precision": 1.0,
+              "recall": 0.28571,
+              "f1": 0.44444,
+              "mean_iou_matched": 0.79328,
+              "average_precision": 0.28571,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.0,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 281.087,
+                "p95_ms": 282.936,
+                "std_ms": 1.438,
+                "mean_ms": 281.052,
+                "min_ms": 279.14,
+                "max_ms": 282.968
+              },
+              "resources": {
+                "regions_median": 53901.0,
+                "pixels_median": 4032000.0,
+                "comparisons_median": 3069874722.0,
+                "memory_mb_median": 495.24,
+                "feature_ms_median": 0.331,
+                "inference_ms_median": 275.169
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 281.087,
+              "p95_ms": 282.936,
+              "std_ms": 1.438,
+              "mean_ms": 281.052,
+              "min_ms": 279.14,
+              "max_ms": 282.968
+            }
+          },
+          "cold": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 4,
+              "fp": 0,
+              "fn": 10,
+              "precision": 1.0,
+              "recall": 0.28571,
+              "f1": 0.44444,
+              "mean_iou_matched": 0.79328,
+              "average_precision": 0.28571,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.0,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 280.812,
+                "p95_ms": 283.303,
+                "std_ms": 1.49,
+                "mean_ms": 281.08,
+                "min_ms": 279.124,
+                "max_ms": 284.545
+              },
+              "resources": {
+                "regions_median": 53901.0,
+                "pixels_median": 4032000.0,
+                "comparisons_median": 3069874722.0,
+                "memory_mb_median": 509.11,
+                "feature_ms_median": 0.307,
+                "inference_ms_median": 275.061
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 280.812,
+              "p95_ms": 283.303,
+              "std_ms": 1.49,
+              "mean_ms": 281.08,
+              "min_ms": 279.124,
+              "max_ms": 284.545
+            }
+          }
+        }
+      },
+      "appearance": {
+        "label": "B · Atención cromática y textura",
+        "combined": {
+          "images": 32,
+          "positive_images": 28,
+          "absent_images": 4,
+          "tp": 16,
+          "fp": 26,
+          "fn": 12,
+          "precision": 0.38095,
+          "recall": 0.57143,
+          "f1": 0.45714,
+          "mean_iou_matched": 0.7591,
+          "average_precision": 0.4979,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.56522,
+          "latency_ms": {
+            "n": 32,
+            "median_ms": 370.658,
+            "p95_ms": 384.675,
+            "std_ms": 17.47,
+            "mean_ms": 372.333,
+            "min_ms": 347.963,
+            "max_ms": 453.955
+          },
+          "resources": {
+            "regions_median": 15956.0,
+            "pixels_median": 2880000.0,
+            "comparisons_median": 28146384.0,
+            "memory_mb_median": 542.61,
+            "feature_ms_median": 6.449,
+            "inference_ms_median": 358.163
+          }
+        },
+        "calibration": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 10,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.625,
+          "recall": 0.71429,
+          "f1": 0.66667,
+          "mean_iou_matched": 0.75603,
+          "average_precision": 0.67347,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.33333,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 369.514,
+            "p95_ms": 399.738,
+            "std_ms": 23.142,
+            "mean_ms": 373.921,
+            "min_ms": 347.963,
+            "max_ms": 453.955
+          },
+          "resources": {
+            "regions_median": 15956.0,
+            "pixels_median": 2880000.0,
+            "comparisons_median": 28146384.0,
+            "memory_mb_median": 542.1,
+            "feature_ms_median": 6.631,
+            "inference_ms_median": 356.414
+          }
+        },
+        "evaluation": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 6,
+          "fp": 20,
+          "fn": 8,
+          "precision": 0.23077,
+          "recall": 0.42857,
+          "f1": 0.3,
+          "mean_iou_matched": 0.76421,
+          "average_precision": 0.33929,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.71429,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 371.508,
+            "p95_ms": 383.193,
+            "std_ms": 9.478,
+            "mean_ms": 370.745,
+            "min_ms": 354.684,
+            "max_ms": 388.355
+          },
+          "resources": {
+            "regions_median": 15956.0,
+            "pixels_median": 2880000.0,
+            "comparisons_median": 28146384.0,
+            "memory_mb_median": 544.03,
+            "feature_ms_median": 6.344,
+            "inference_ms_median": 360.488
+          }
+        },
+        "errors": 0,
+        "cache": {
+          "warm": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 8,
+              "fp": 13,
+              "fn": 6,
+              "precision": 0.38095,
+              "recall": 0.57143,
+              "f1": 0.45714,
+              "mean_iou_matched": 0.7591,
+              "average_precision": 0.4979,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.56522,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 368.882,
+                "p95_ms": 398.973,
+                "std_ms": 23.386,
+                "mean_ms": 373.054,
+                "min_ms": 347.963,
+                "max_ms": 453.955
+              },
+              "resources": {
+                "regions_median": 15956.0,
+                "pixels_median": 2880000.0,
+                "comparisons_median": 28146384.0,
+                "memory_mb_median": 546.25,
+                "feature_ms_median": 6.479,
+                "inference_ms_median": 356.142
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 368.882,
+              "p95_ms": 398.973,
+              "std_ms": 23.386,
+              "mean_ms": 373.054,
+              "min_ms": 347.963,
+              "max_ms": 453.955
+            }
+          },
+          "cold": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 8,
+              "fp": 13,
+              "fn": 6,
+              "precision": 0.38095,
+              "recall": 0.57143,
+              "f1": 0.45714,
+              "mean_iou_matched": 0.7591,
+              "average_precision": 0.4979,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.56522,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 372.09,
+                "p95_ms": 383.338,
+                "std_ms": 9.097,
+                "mean_ms": 371.613,
+                "min_ms": 355.137,
+                "max_ms": 388.355
+              },
+              "resources": {
+                "regions_median": 15956.0,
+                "pixels_median": 2880000.0,
+                "comparisons_median": 28146384.0,
+                "memory_mb_median": 537.29,
+                "feature_ms_median": 6.18,
+                "inference_ms_median": 360.547
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 372.09,
+              "p95_ms": 383.338,
+              "std_ms": 9.097,
+              "mean_ms": 371.613,
+              "min_ms": 355.137,
+              "max_ms": 388.355
+            }
+          }
+        }
+      },
+      "geometry": {
+        "label": "C · Correspondencia geométrica",
+        "combined": {
+          "images": 32,
+          "positive_images": 28,
+          "absent_images": 4,
+          "tp": 10,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.35714,
+          "f1": 0.52632,
+          "mean_iou_matched": 0.71637,
+          "average_precision": 0.35714,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 32,
+            "median_ms": 53.317,
+            "p95_ms": 63.988,
+            "std_ms": 4.17,
+            "mean_ms": 54.353,
+            "min_ms": 49.98,
+            "max_ms": 66.156
+          },
+          "resources": {
+            "regions_median": 0.0,
+            "pixels_median": 576000.0,
+            "comparisons_median": 25.0,
+            "memory_mb_median": 469.38,
+            "feature_ms_median": 49.281,
+            "inference_ms_median": 1.34
+          }
+        },
+        "calibration": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.42857,
+          "f1": 0.6,
+          "mean_iou_matched": 0.73362,
+          "average_precision": 0.42857,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 53.827,
+            "p95_ms": 64.723,
+            "std_ms": 5.164,
+            "mean_ms": 55.167,
+            "min_ms": 49.98,
+            "max_ms": 66.156
+          },
+          "resources": {
+            "regions_median": 0.0,
+            "pixels_median": 576000.0,
+            "comparisons_median": 34.0,
+            "memory_mb_median": 466.33,
+            "feature_ms_median": 49.368,
+            "inference_ms_median": 1.315
+          }
+        },
+        "evaluation": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 4,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.28571,
+          "f1": 0.44444,
+          "mean_iou_matched": 0.6905,
+          "average_precision": 0.28571,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.0,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 52.957,
+            "p95_ms": 58.155,
+            "std_ms": 2.801,
+            "mean_ms": 53.539,
+            "min_ms": 50.469,
+            "max_ms": 59.276
+          },
+          "resources": {
+            "regions_median": 0.0,
+            "pixels_median": 576000.0,
+            "comparisons_median": 17.0,
+            "memory_mb_median": 470.67,
+            "feature_ms_median": 49.264,
+            "inference_ms_median": 1.377
+          }
+        },
+        "errors": 0,
+        "cache": {
+          "warm": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 5,
+              "fp": 0,
+              "fn": 9,
+              "precision": 1.0,
+              "recall": 0.35714,
+              "f1": 0.52632,
+              "mean_iou_matched": 0.71637,
+              "average_precision": 0.35714,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.0,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 52.447,
+                "p95_ms": 63.895,
+                "std_ms": 4.605,
+                "mean_ms": 54.266,
+                "min_ms": 50.247,
+                "max_ms": 64.245
+              },
+              "resources": {
+                "regions_median": 0.0,
+                "pixels_median": 576000.0,
+                "comparisons_median": 25.0,
+                "memory_mb_median": 446.74,
+                "feature_ms_median": 49.281,
+                "inference_ms_median": 1.366
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 52.447,
+              "p95_ms": 63.895,
+              "std_ms": 4.605,
+              "mean_ms": 54.266,
+              "min_ms": 50.247,
+              "max_ms": 64.245
+            }
+          },
+          "cold": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 5,
+              "fp": 0,
+              "fn": 9,
+              "precision": 1.0,
+              "recall": 0.35714,
+              "f1": 0.52632,
+              "mean_iou_matched": 0.71637,
+              "average_precision": 0.35714,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.0,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 53.815,
+                "p95_ms": 59.876,
+                "std_ms": 3.835,
+                "mean_ms": 54.439,
+                "min_ms": 49.98,
+                "max_ms": 66.156
+              },
+              "resources": {
+                "regions_median": 0.0,
+                "pixels_median": 576000.0,
+                "comparisons_median": 25.0,
+                "memory_mb_median": 486.81,
+                "feature_ms_median": 49.983,
+                "inference_ms_median": 1.337
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 53.815,
+              "p95_ms": 59.876,
+              "std_ms": 3.835,
+              "mean_ms": 54.439,
+              "min_ms": 49.98,
+              "max_ms": 66.156
+            }
+          }
+        }
+      },
+      "bioinspired": {
+        "label": "E · WallyVision bioinspirado",
+        "combined": {
+          "images": 32,
+          "positive_images": 28,
+          "absent_images": 4,
+          "tp": 16,
+          "fp": 38,
+          "fn": 12,
+          "precision": 0.2963,
+          "recall": 0.57143,
+          "f1": 0.39024,
+          "mean_iou_matched": 0.78754,
+          "average_precision": 0.35602,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.65517,
+          "latency_ms": {
+            "n": 32,
+            "median_ms": 1472.293,
+            "p95_ms": 1749.669,
+            "std_ms": 217.839,
+            "mean_ms": 1463.714,
+            "min_ms": 1099.802,
+            "max_ms": 1970.405
+          },
+          "resources": {
+            "regions_median": 140.0,
+            "pixels_median": 539200.0,
+            "comparisons_median": 282800.0,
+            "memory_mb_median": 480.0,
+            "feature_ms_median": 1207.908,
+            "inference_ms_median": 86.025
+          }
+        },
+        "calibration": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 10,
+          "fp": 12,
+          "fn": 4,
+          "precision": 0.45455,
+          "recall": 0.71429,
+          "f1": 0.55556,
+          "mean_iou_matched": 0.77758,
+          "average_precision": 0.55844,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.5,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 1399.807,
+            "p95_ms": 1734.155,
+            "std_ms": 206.288,
+            "mean_ms": 1434.921,
+            "min_ms": 1117.577,
+            "max_ms": 1769.937
+          },
+          "resources": {
+            "regions_median": 140.0,
+            "pixels_median": 544000.0,
+            "comparisons_median": 282800.0,
+            "memory_mb_median": 491.85,
+            "feature_ms_median": 1139.978,
+            "inference_ms_median": 86.331
+          }
+        },
+        "evaluation": {
+          "images": 16,
+          "positive_images": 14,
+          "absent_images": 2,
+          "tp": 6,
+          "fp": 26,
+          "fn": 8,
+          "precision": 0.1875,
+          "recall": 0.42857,
+          "f1": 0.26087,
+          "mean_iou_matched": 0.80416,
+          "average_precision": 0.27551,
+          "mAP": null,
+          "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+          "false_positive_rate": 0.76471,
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 1506.737,
+            "p95_ms": 1792.417,
+            "std_ms": 231.835,
+            "mean_ms": 1492.507,
+            "min_ms": 1099.802,
+            "max_ms": 1970.405
+          },
+          "resources": {
+            "regions_median": 104.0,
+            "pixels_median": 515200.0,
+            "comparisons_median": 210080.0,
+            "memory_mb_median": 480.0,
+            "feature_ms_median": 1228.294,
+            "inference_ms_median": 85.835
+          }
+        },
+        "errors": 0,
+        "cache": {
+          "warm": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 8,
+              "fp": 19,
+              "fn": 6,
+              "precision": 0.2963,
+              "recall": 0.57143,
+              "f1": 0.39024,
+              "mean_iou_matched": 0.78754,
+              "average_precision": 0.35602,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.65517,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 1381.675,
+                "p95_ms": 1564.794,
+                "std_ms": 165.807,
+                "mean_ms": 1347.199,
+                "min_ms": 1099.802,
+                "max_ms": 1712.324
+              },
+              "resources": {
+                "regions_median": 140.0,
+                "pixels_median": 539200.0,
+                "comparisons_median": 282800.0,
+                "memory_mb_median": 511.22,
+                "feature_ms_median": 1088.867,
+                "inference_ms_median": 15.405
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 1381.675,
+              "p95_ms": 1564.794,
+              "std_ms": 165.807,
+              "mean_ms": 1347.199,
+              "min_ms": 1099.802,
+              "max_ms": 1712.324
+            }
+          },
+          "cold": {
+            "metrics": {
+              "images": 16,
+              "positive_images": 14,
+              "absent_images": 2,
+              "tp": 8,
+              "fp": 19,
+              "fn": 6,
+              "precision": 0.2963,
+              "recall": 0.57143,
+              "f1": 0.39024,
+              "mean_iou_matched": 0.78754,
+              "average_precision": 0.35602,
+              "mAP": null,
+              "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+              "false_positive_rate": 0.65517,
+              "latency_ms": {
+                "n": 16,
+                "median_ms": 1582.304,
+                "p95_ms": 1820.054,
+                "std_ms": 204.003,
+                "mean_ms": 1580.229,
+                "min_ms": 1232.8,
+                "max_ms": 1970.405
+              },
+              "resources": {
+                "regions_median": 140.0,
+                "pixels_median": 539200.0,
+                "comparisons_median": 282800.0,
+                "memory_mb_median": 395.12,
+                "feature_ms_median": 1241.955,
+                "inference_ms_median": 100.578
+              }
+            },
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 1582.304,
+              "p95_ms": 1820.054,
+              "std_ms": 204.003,
+              "mean_ms": 1580.229,
+              "min_ms": 1232.8,
+              "max_ms": 1970.405
+            }
+          }
+        }
+      }
+    },
+    "scenes": [
+      {
+        "scene_id": "n100_s1101_r0",
+        "seed": 1101,
+        "n_distractors": 100,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n100_s2202_r0",
+        "seed": 2202,
+        "n_distractors": 100,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n100_s3303_r0",
+        "seed": 3303,
+        "n_distractors": 100,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n100_s4404_r0",
+        "seed": 4404,
+        "n_distractors": 100,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n500_s1101_r0",
+        "seed": 1101,
+        "n_distractors": 500,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n500_s2202_r0",
+        "seed": 2202,
+        "n_distractors": 500,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n500_s3303_r0",
+        "seed": 3303,
+        "n_distractors": 500,
+        "split": "evaluation",
+        "absent": true
+      },
+      {
+        "scene_id": "n500_s4404_r0",
+        "seed": 4404,
+        "n_distractors": 500,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n1000_s1101_r0",
+        "seed": 1101,
+        "n_distractors": 1000,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n1000_s2202_r0",
+        "seed": 2202,
+        "n_distractors": 1000,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n1000_s3303_r0",
+        "seed": 3303,
+        "n_distractors": 1000,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n1000_s4404_r0",
+        "seed": 4404,
+        "n_distractors": 1000,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n3000_s1101_r0",
+        "seed": 1101,
+        "n_distractors": 3000,
+        "split": "calibration",
+        "absent": false
+      },
+      {
+        "scene_id": "n3000_s2202_r0",
+        "seed": 2202,
+        "n_distractors": 3000,
+        "split": "calibration",
+        "absent": true
+      },
+      {
+        "scene_id": "n3000_s3303_r0",
+        "seed": 3303,
+        "n_distractors": 3000,
+        "split": "evaluation",
+        "absent": false
+      },
+      {
+        "scene_id": "n3000_s4404_r0",
+        "seed": 4404,
+        "n_distractors": 3000,
+        "split": "evaluation",
+        "absent": false
+      }
+    ],
+    "environment": {
+      "python": "3.12.14",
+      "opencv": "4.10.0",
+      "numpy": "2.1.3",
+      "platform": "macOS-15.1-arm64-arm-64bit",
+      "cpu_count": 12,
+      "dinov2": {
+        "name": "DINOv2 Small (ONNX, ONNX Runtime CPU)",
+        "available": true,
+        "loaded": true,
+        "model_path": "/Users/david.roncal/Downloads/mi proyecto/wallyvision-ai-lab/models/dinov2-small.onnx",
+        "size_mb": 84.4,
+        "cache": {
+          "entries": 11,
+          "capacity": 256,
+          "hits": 0,
+          "misses": 11,
+          "hit_rate": 0.0
+        },
+        "load_error": null,
+        "download_hint": null
+      },
+      "model_warmup_ms": 631.5
+    },
+    "methodology": {
+      "split": "Primeras seeds = calibración, resto = evaluación. Las etiquetas solo se usan aquí, nunca en los motores.",
+      "match": "Una detección aceptada es TP si IoU ≥ 0,5 con el objetivo. Detecciones adicionales = FP; objetivo no detectado = FN.",
+      "absent_scenes": "Escenas sin objetivo detectan falsos positivos.",
+      "ap": "AP por interpolación de todos los puntos sobre predicciones aceptadas de la clase wally.",
+      "latency": "Tiempo de pared medido en el backend; la animación de la UI no altera la medición."
+    }
+  },
+  "runs": [
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 282.753,
+      "engine_latency_ms": 282.43,
+      "feature_ms": 0.352,
+      "inference_ms": 277.258,
+      "verification_ms": 0.0,
+      "memory_mb": 475.56,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.53332,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.53332,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.925,
+      "engine_latency_ms": 282.707,
+      "feature_ms": 0.316,
+      "inference_ms": 277.175,
+      "verification_ms": 0.0,
+      "memory_mb": 483.23,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38322,
+      "top_bbox": [
+        567.0,
+        329.0,
+        661.0,
+        456.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 281.696,
+      "engine_latency_ms": 281.496,
+      "feature_ms": 0.34,
+      "inference_ms": 275.581,
+      "verification_ms": 0.0,
+      "memory_mb": 483.25,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.76671,
+      "prediction_details": [
+        {
+          "score": 0.44002,
+          "correct": true,
+          "iou": 0.76671
+        }
+      ],
+      "top_score": 0.44002,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.968,
+      "engine_latency_ms": 282.746,
+      "feature_ms": 0.429,
+      "inference_ms": 277.678,
+      "verification_ms": 0.0,
+      "memory_mb": 486.36,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.39274,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 279.415,
+      "engine_latency_ms": 279.203,
+      "feature_ms": 0.393,
+      "inference_ms": 273.371,
+      "verification_ms": 0.0,
+      "memory_mb": 489.42,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.43617,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.43617,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.151,
+      "engine_latency_ms": 279.941,
+      "feature_ms": 0.291,
+      "inference_ms": 274.596,
+      "verification_ms": 0.0,
+      "memory_mb": 492.95,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.3018,
+      "top_bbox": [
+        567.0,
+        329.0,
+        661.0,
+        456.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 279.518,
+      "engine_latency_ms": 279.22,
+      "feature_ms": 0.333,
+      "inference_ms": 273.93,
+      "verification_ms": 0.0,
+      "memory_mb": 493.12,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.23282,
+      "top_bbox": [
+        616.0,
+        42.0,
+        695.0,
+        149.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.733,
+      "engine_latency_ms": 280.527,
+      "feature_ms": 0.349,
+      "inference_ms": 274.757,
+      "verification_ms": 0.0,
+      "memory_mb": 494.12,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.28716,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 279.582,
+      "engine_latency_ms": 279.351,
+      "feature_ms": 0.178,
+      "inference_ms": 274.322,
+      "verification_ms": 0.0,
+      "memory_mb": 496.36,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.42661,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.42661,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 281.441,
+      "engine_latency_ms": 281.233,
+      "feature_ms": 0.314,
+      "inference_ms": 276.047,
+      "verification_ms": 0.0,
+      "memory_mb": 496.41,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.27293,
+      "top_bbox": [
+        231.0,
+        273.0,
+        298.0,
+        363.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.148,
+      "engine_latency_ms": 281.921,
+      "feature_ms": 0.358,
+      "inference_ms": 275.956,
+      "verification_ms": 0.0,
+      "memory_mb": 496.41,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.29265,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.432,
+      "engine_latency_ms": 282.304,
+      "feature_ms": 0.278,
+      "inference_ms": 276.103,
+      "verification_ms": 0.0,
+      "memory_mb": 496.44,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.27591,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.116,
+      "engine_latency_ms": 279.751,
+      "feature_ms": 0.234,
+      "inference_ms": 274.041,
+      "verification_ms": 0.0,
+      "memory_mb": 496.44,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.33594,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 279.14,
+      "engine_latency_ms": 278.907,
+      "feature_ms": 0.329,
+      "inference_ms": 272.882,
+      "verification_ms": 0.0,
+      "memory_mb": 503.19,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.20628,
+      "top_bbox": [
+        0.0,
+        196.0,
+        67.0,
+        286.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 279.388,
+      "engine_latency_ms": 279.127,
+      "feature_ms": 0.316,
+      "inference_ms": 273.571,
+      "verification_ms": 0.0,
+      "memory_mb": 503.19,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.26448,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.423,
+      "engine_latency_ms": 282.184,
+      "feature_ms": 0.352,
+      "inference_ms": 275.946,
+      "verification_ms": 0.0,
+      "memory_mb": 503.19,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.21703,
+      "top_bbox": [
+        0.0,
+        231.0,
+        67.0,
+        321.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 280.107,
+      "engine_latency_ms": 279.887,
+      "feature_ms": 0.457,
+      "inference_ms": 275.358,
+      "verification_ms": 0.0,
+      "memory_mb": 508.72,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.53332,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.53332,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.831,
+      "engine_latency_ms": 282.624,
+      "feature_ms": 0.381,
+      "inference_ms": 277.809,
+      "verification_ms": 0.0,
+      "memory_mb": 508.72,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38322,
+      "top_bbox": [
+        567.0,
+        329.0,
+        661.0,
+        456.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 282.377,
+      "engine_latency_ms": 282.137,
+      "feature_ms": 0.315,
+      "inference_ms": 276.319,
+      "verification_ms": 0.0,
+      "memory_mb": 508.75,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.76671,
+      "prediction_details": [
+        {
+          "score": 0.44002,
+          "correct": true,
+          "iou": 0.76671
+        }
+      ],
+      "top_score": 0.44002,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.058,
+      "engine_latency_ms": 279.863,
+      "feature_ms": 0.262,
+      "inference_ms": 275.26,
+      "verification_ms": 0.0,
+      "memory_mb": 508.75,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.39274,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 281.333,
+      "engine_latency_ms": 281.09,
+      "feature_ms": 0.306,
+      "inference_ms": 274.625,
+      "verification_ms": 0.0,
+      "memory_mb": 508.78,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.43617,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.43617,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 279.124,
+      "engine_latency_ms": 278.897,
+      "feature_ms": 0.449,
+      "inference_ms": 273.826,
+      "verification_ms": 0.0,
+      "memory_mb": 508.81,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.3018,
+      "top_bbox": [
+        567.0,
+        329.0,
+        661.0,
+        456.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 280.772,
+      "engine_latency_ms": 280.557,
+      "feature_ms": 0.221,
+      "inference_ms": 273.989,
+      "verification_ms": 0.0,
+      "memory_mb": 509.08,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.23282,
+      "top_bbox": [
+        616.0,
+        42.0,
+        695.0,
+        149.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.201,
+      "engine_latency_ms": 279.975,
+      "feature_ms": 0.282,
+      "inference_ms": 274.426,
+      "verification_ms": 0.0,
+      "memory_mb": 509.08,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.28716,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 280.851,
+      "engine_latency_ms": 280.63,
+      "feature_ms": 0.244,
+      "inference_ms": 275.566,
+      "verification_ms": 0.0,
+      "memory_mb": 511.88,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80214,
+      "prediction_details": [
+        {
+          "score": 0.42661,
+          "correct": true,
+          "iou": 0.80214
+        }
+      ],
+      "top_score": 0.42661,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 279.627,
+      "engine_latency_ms": 279.393,
+      "feature_ms": 0.358,
+      "inference_ms": 274.156,
+      "verification_ms": 0.0,
+      "memory_mb": 513.33,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.27293,
+      "top_bbox": [
+        231.0,
+        273.0,
+        298.0,
+        363.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 279.261,
+      "engine_latency_ms": 279.057,
+      "feature_ms": 0.269,
+      "inference_ms": 274.183,
+      "verification_ms": 0.0,
+      "memory_mb": 513.33,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.29265,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 282.889,
+      "engine_latency_ms": 282.663,
+      "feature_ms": 0.341,
+      "inference_ms": 277.014,
+      "verification_ms": 0.0,
+      "memory_mb": 513.33,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.27591,
+      "top_bbox": [
+        350.0,
+        385.0,
+        444.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 284.545,
+      "engine_latency_ms": 284.302,
+      "feature_ms": 0.31,
+      "inference_ms": 278.561,
+      "verification_ms": 0.0,
+      "memory_mb": 513.34,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.33594,
+      "top_bbox": [
+        336.0,
+        385.0,
+        430.0,
+        512.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 281.814,
+      "engine_latency_ms": 281.574,
+      "feature_ms": 0.309,
+      "inference_ms": 275.779,
+      "verification_ms": 0.0,
+      "memory_mb": 510.86,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.20628,
+      "top_bbox": [
+        0.0,
+        196.0,
+        67.0,
+        286.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 281.117,
+      "engine_latency_ms": 280.88,
+      "feature_ms": 0.299,
+      "inference_ms": 274.862,
+      "verification_ms": 0.0,
+      "memory_mb": 510.95,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.26448,
+      "top_bbox": [
+        434.0,
+        322.0,
+        528.0,
+        449.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "exhaustive",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 280.365,
+      "engine_latency_ms": 280.134,
+      "feature_ms": 0.293,
+      "inference_ms": 274.744,
+      "verification_ms": 0.0,
+      "memory_mb": 509.14,
+      "regions": 53901,
+      "pixels": 4032000,
+      "comparisons": 3069874722,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.21703,
+      "top_bbox": [
+        0.0,
+        231.0,
+        67.0,
+        321.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 453.955,
+      "engine_latency_ms": 453.739,
+      "feature_ms": 102.418,
+      "inference_ms": 346.974,
+      "verification_ms": 346.974,
+      "memory_mb": 528.64,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.50044,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.50044,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 347.963,
+      "engine_latency_ms": 347.731,
+      "feature_ms": 6.24,
+      "inference_ms": 336.515,
+      "verification_ms": 336.515,
+      "memory_mb": 532.25,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 3,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "best_iou": 0.64352,
+      "prediction_details": [
+        {
+          "score": 0.45602,
+          "correct": true,
+          "iou": 0.64352
+        },
+        {
+          "score": 0.42304,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41999,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40504,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.45602,
+      "top_bbox": [
+        572.0,
+        330.0,
+        657.0,
+        445.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 354.684,
+      "engine_latency_ms": 354.444,
+      "feature_ms": 7.104,
+      "inference_ms": 342.274,
+      "verification_ms": 342.274,
+      "memory_mb": 533.72,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.85423,
+      "prediction_details": [
+        {
+          "score": 0.53362,
+          "correct": true,
+          "iou": 0.85423
+        }
+      ],
+      "top_score": 0.53362,
+      "top_bbox": [
+        440.0,
+        330.0,
+        525.0,
+        445.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 356.576,
+      "engine_latency_ms": 356.36,
+      "feature_ms": 5.771,
+      "inference_ms": 346.351,
+      "verification_ms": 346.351,
+      "memory_mb": 533.73,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 9,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18182,
+      "best_iou": 0.67732,
+      "prediction_details": [
+        {
+          "score": 0.48358,
+          "correct": true,
+          "iou": 0.67732
+        },
+        {
+          "score": 0.42928,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.42529,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41753,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41641,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41416,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41325,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41042,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40185,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40123,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.48358,
+      "top_bbox": [
+        341.0,
+        374.0,
+        449.0,
+        520.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 363.036,
+      "engine_latency_ms": 362.809,
+      "feature_ms": 7.091,
+      "inference_ms": 350.45,
+      "verification_ms": 350.45,
+      "memory_mb": 541.22,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.46796,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.46796,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 363.973,
+      "engine_latency_ms": 363.763,
+      "feature_ms": 6.65,
+      "inference_ms": 352.603,
+      "verification_ms": 352.603,
+      "memory_mb": 545.09,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.3904,
+      "top_bbox": [
+        572.0,
+        319.0,
+        680.0,
+        465.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 371.53,
+      "engine_latency_ms": 371.296,
+      "feature_ms": 6.061,
+      "inference_ms": 360.72,
+      "verification_ms": 360.72,
+      "memory_mb": 545.81,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38206,
+      "top_bbox": [
+        616.0,
+        33.0,
+        701.0,
+        148.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 367.23,
+      "engine_latency_ms": 366.991,
+      "feature_ms": 5.718,
+      "inference_ms": 355.716,
+      "verification_ms": 355.716,
+      "memory_mb": 546.05,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.66667,
+      "best_iou": 0.76108,
+      "prediction_details": [
+        {
+          "score": 0.41699,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41539,
+          "correct": true,
+          "iou": 0.76108
+        }
+      ],
+      "top_score": 0.41699,
+      "top_bbox": [
+        0.0,
+        187.0,
+        67.0,
+        277.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 369.839,
+      "engine_latency_ms": 369.607,
+      "feature_ms": 5.892,
+      "inference_ms": 358.236,
+      "verification_ms": 358.236,
+      "memory_mb": 546.44,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.46127,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.46127,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 367.496,
+      "engine_latency_ms": 367.259,
+      "feature_ms": 7.252,
+      "inference_ms": 355.447,
+      "verification_ms": 355.447,
+      "memory_mb": 546.7,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37908,
+      "top_bbox": [
+        231.0,
+        275.0,
+        298.0,
+        365.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 376.245,
+      "engine_latency_ms": 376.01,
+      "feature_ms": 6.492,
+      "inference_ms": 364.426,
+      "verification_ms": 364.426,
+      "memory_mb": 547.91,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37105,
+      "top_bbox": [
+        660.0,
+        99.0,
+        727.0,
+        189.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 367.926,
+      "engine_latency_ms": 367.666,
+      "feature_ms": 6.243,
+      "inference_ms": 356.568,
+      "verification_ms": 356.568,
+      "memory_mb": 548.22,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38847,
+      "top_bbox": [
+        11.0,
+        187.0,
+        78.0,
+        277.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 371.476,
+      "engine_latency_ms": 371.214,
+      "feature_ms": 6.672,
+      "inference_ms": 359.092,
+      "verification_ms": 359.092,
+      "memory_mb": 548.44,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.41053,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.41053,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 380.507,
+      "engine_latency_ms": 380.238,
+      "feature_ms": 6.788,
+      "inference_ms": 368.518,
+      "verification_ms": 368.518,
+      "memory_mb": 549.48,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.36111,
+      "top_bbox": [
+        0.0,
+        198.0,
+        67.0,
+        288.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 380.646,
+      "engine_latency_ms": 380.399,
+      "feature_ms": 6.465,
+      "inference_ms": 368.689,
+      "verification_ms": 368.689,
+      "memory_mb": 551.66,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.34435,
+      "top_bbox": [
+        286.0,
+        176.0,
+        353.0,
+        266.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 375.775,
+      "engine_latency_ms": 375.518,
+      "feature_ms": 6.444,
+      "inference_ms": 363.727,
+      "verification_ms": 363.727,
+      "memory_mb": 551.8,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37699,
+      "top_bbox": [
+        0.0,
+        220.0,
+        67.0,
+        310.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 363.546,
+      "engine_latency_ms": 363.325,
+      "feature_ms": 5.766,
+      "inference_ms": 352.651,
+      "verification_ms": 352.651,
+      "memory_mb": 555.33,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.50044,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.50044,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 355.137,
+      "engine_latency_ms": 354.892,
+      "feature_ms": 5.579,
+      "inference_ms": 344.437,
+      "verification_ms": 344.437,
+      "memory_mb": 558.47,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 3,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "best_iou": 0.64352,
+      "prediction_details": [
+        {
+          "score": 0.45602,
+          "correct": true,
+          "iou": 0.64352
+        },
+        {
+          "score": 0.42304,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41999,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40504,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.45602,
+      "top_bbox": [
+        572.0,
+        330.0,
+        657.0,
+        445.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 358.159,
+      "engine_latency_ms": 357.936,
+      "feature_ms": 6.76,
+      "inference_ms": 346.267,
+      "verification_ms": 346.267,
+      "memory_mb": 559.36,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.85423,
+      "prediction_details": [
+        {
+          "score": 0.53362,
+          "correct": true,
+          "iou": 0.85423
+        }
+      ],
+      "top_score": 0.53362,
+      "top_bbox": [
+        440.0,
+        330.0,
+        525.0,
+        445.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 362.268,
+      "engine_latency_ms": 362.017,
+      "feature_ms": 6.009,
+      "inference_ms": 351.272,
+      "verification_ms": 351.272,
+      "memory_mb": 559.36,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 9,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18182,
+      "best_iou": 0.67732,
+      "prediction_details": [
+        {
+          "score": 0.48358,
+          "correct": true,
+          "iou": 0.67732
+        },
+        {
+          "score": 0.42928,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.42529,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41753,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41641,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41416,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41325,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41042,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40185,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.40123,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.48358,
+      "top_bbox": [
+        341.0,
+        374.0,
+        449.0,
+        520.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 369.189,
+      "engine_latency_ms": 368.948,
+      "feature_ms": 6.14,
+      "inference_ms": 357.381,
+      "verification_ms": 357.381,
+      "memory_mb": 537.28,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.46796,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.46796,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 366.576,
+      "engine_latency_ms": 366.394,
+      "feature_ms": 7.024,
+      "inference_ms": 354.551,
+      "verification_ms": 354.551,
+      "memory_mb": 537.3,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.3904,
+      "top_bbox": [
+        572.0,
+        319.0,
+        680.0,
+        465.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 368.035,
+      "engine_latency_ms": 367.833,
+      "feature_ms": 5.478,
+      "inference_ms": 358.091,
+      "verification_ms": 358.091,
+      "memory_mb": 537.3,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38206,
+      "top_bbox": [
+        616.0,
+        33.0,
+        701.0,
+        148.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 375.276,
+      "engine_latency_ms": 375.043,
+      "feature_ms": 6.579,
+      "inference_ms": 363.908,
+      "verification_ms": 363.908,
+      "memory_mb": 542.25,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.66667,
+      "best_iou": 0.76108,
+      "prediction_details": [
+        {
+          "score": 0.41699,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.41539,
+          "correct": true,
+          "iou": 0.76108
+        }
+      ],
+      "top_score": 0.41699,
+      "top_bbox": [
+        0.0,
+        187.0,
+        67.0,
+        277.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 372.694,
+      "engine_latency_ms": 372.445,
+      "feature_ms": 5.99,
+      "inference_ms": 360.838,
+      "verification_ms": 360.838,
+      "memory_mb": 542.97,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.46127,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.46127,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 377.847,
+      "engine_latency_ms": 377.62,
+      "feature_ms": 5.837,
+      "inference_ms": 367.178,
+      "verification_ms": 367.178,
+      "memory_mb": 331.2,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37908,
+      "top_bbox": [
+        231.0,
+        275.0,
+        298.0,
+        365.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 376.259,
+      "engine_latency_ms": 376.03,
+      "feature_ms": 6.126,
+      "inference_ms": 365.501,
+      "verification_ms": 365.501,
+      "memory_mb": 342.39,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37105,
+      "top_bbox": [
+        660.0,
+        99.0,
+        727.0,
+        189.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 371.486,
+      "engine_latency_ms": 371.228,
+      "feature_ms": 6.571,
+      "inference_ms": 360.256,
+      "verification_ms": 360.256,
+      "memory_mb": 349.91,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.38847,
+      "top_bbox": [
+        11.0,
+        187.0,
+        78.0,
+        277.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 377.838,
+      "engine_latency_ms": 377.577,
+      "feature_ms": 6.869,
+      "inference_ms": 366.425,
+      "verification_ms": 366.425,
+      "memory_mb": 356.56,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78416,
+      "prediction_details": [
+        {
+          "score": 0.41053,
+          "correct": true,
+          "iou": 0.78416
+        }
+      ],
+      "top_score": 0.41053,
+      "top_bbox": [
+        341.0,
+        385.0,
+        426.0,
+        500.0
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 381.665,
+      "engine_latency_ms": 381.393,
+      "feature_ms": 6.612,
+      "inference_ms": 369.615,
+      "verification_ms": 369.615,
+      "memory_mb": 356.94,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.36111,
+      "top_bbox": [
+        0.0,
+        198.0,
+        67.0,
+        288.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 388.355,
+      "engine_latency_ms": 388.098,
+      "feature_ms": 6.453,
+      "inference_ms": 375.994,
+      "verification_ms": 375.994,
+      "memory_mb": 356.94,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.34435,
+      "top_bbox": [
+        286.0,
+        176.0,
+        353.0,
+        266.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "appearance",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 381.472,
+      "engine_latency_ms": 381.207,
+      "feature_ms": 6.22,
+      "inference_ms": 370.389,
+      "verification_ms": 370.389,
+      "memory_mb": 357.38,
+      "regions": 15956,
+      "pixels": 2880000,
+      "comparisons": 28146384,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.37699,
+      "top_bbox": [
+        0.0,
+        220.0,
+        67.0,
+        310.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 63.778,
+      "engine_latency_ms": 63.538,
+      "feature_ms": 47.315,
+      "inference_ms": 9.969,
+      "verification_ms": 9.969,
+      "memory_mb": 427.08,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 38,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.81091,
+      "prediction_details": [
+        {
+          "score": 0.58588,
+          "correct": true,
+          "iou": 0.81091
+        }
+      ],
+      "top_score": 0.58588,
+      "top_bbox": [
+        337.52,
+        391.74,
+        433.07,
+        515.33
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 56.675,
+      "engine_latency_ms": 56.436,
+      "feature_ms": 43.11,
+      "inference_ms": 9.182,
+      "verification_ms": 9.182,
+      "memory_mb": 431.14,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 30,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.67134,
+      "prediction_details": [
+        {
+          "score": 0.59428,
+          "correct": true,
+          "iou": 0.67134
+        }
+      ],
+      "top_score": 0.59428,
+      "top_bbox": [
+        568.46,
+        339.83,
+        681.57,
+        478.05
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 56.098,
+      "engine_latency_ms": 55.894,
+      "feature_ms": 42.545,
+      "inference_ms": 9.395,
+      "verification_ms": 9.395,
+      "memory_mb": 432.98,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 42,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.70972,
+      "prediction_details": [
+        {
+          "score": 0.66263,
+          "correct": true,
+          "iou": 0.70972
+        }
+      ],
+      "top_score": 0.66263,
+      "top_bbox": [
+        439.59,
+        332.07,
+        542.18,
+        457.78
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 59.276,
+      "engine_latency_ms": 59.07,
+      "feature_ms": 44.096,
+      "inference_ms": 10.615,
+      "verification_ms": 10.615,
+      "memory_mb": 434.69,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 36,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.67127,
+      "prediction_details": [
+        {
+          "score": 0.52875,
+          "correct": true,
+          "iou": 0.67127
+        }
+      ],
+      "top_score": 0.52875,
+      "top_bbox": [
+        333.6,
+        396.33,
+        445.57,
+        537.77
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 64.245,
+      "engine_latency_ms": 64.029,
+      "feature_ms": 49.958,
+      "inference_ms": 9.348,
+      "verification_ms": 9.348,
+      "memory_mb": 437.66,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 18,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.71861,
+      "prediction_details": [
+        {
+          "score": 0.62262,
+          "correct": true,
+          "iou": 0.71861
+        }
+      ],
+      "top_score": 0.62262,
+      "top_bbox": [
+        335.9,
+        397.12,
+        439.58,
+        521.54
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.247,
+      "engine_latency_ms": 50.02,
+      "feature_ms": 49.114,
+      "inference_ms": 0.725,
+      "verification_ms": 0.0,
+      "memory_mb": 439.78,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 52.048,
+      "engine_latency_ms": 51.838,
+      "feature_ms": 50.437,
+      "inference_ms": 1.016,
+      "verification_ms": 1.016,
+      "memory_mb": 442.52,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.469,
+      "engine_latency_ms": 50.253,
+      "feature_ms": 49.448,
+      "inference_ms": 0.744,
+      "verification_ms": 0.0,
+      "memory_mb": 444.78,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 91,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.788,
+      "engine_latency_ms": 50.573,
+      "feature_ms": 49.022,
+      "inference_ms": 1.317,
+      "verification_ms": 1.317,
+      "memory_mb": 448.7,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.775,
+      "engine_latency_ms": 50.557,
+      "feature_ms": 49.622,
+      "inference_ms": 0.736,
+      "verification_ms": 0.0,
+      "memory_mb": 450.64,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 52.02,
+      "engine_latency_ms": 51.823,
+      "feature_ms": 49.993,
+      "inference_ms": 1.475,
+      "verification_ms": 1.475,
+      "memory_mb": 454.45,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 52.845,
+      "engine_latency_ms": 52.644,
+      "feature_ms": 51.123,
+      "inference_ms": 1.298,
+      "verification_ms": 1.298,
+      "memory_mb": 457.12,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.723,
+      "engine_latency_ms": 50.489,
+      "feature_ms": 48.587,
+      "inference_ms": 1.415,
+      "verification_ms": 1.415,
+      "memory_mb": 460.83,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 53.524,
+      "engine_latency_ms": 53.29,
+      "feature_ms": 52.328,
+      "inference_ms": 0.757,
+      "verification_ms": 0.0,
+      "memory_mb": 462.67,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.55,
+      "engine_latency_ms": 50.319,
+      "feature_ms": 48.761,
+      "inference_ms": 1.267,
+      "verification_ms": 1.267,
+      "memory_mb": 463.55,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 54.202,
+      "engine_latency_ms": 53.97,
+      "feature_ms": 51.074,
+      "inference_ms": 2.56,
+      "verification_ms": 2.56,
+      "memory_mb": 468.77,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 20,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 54.604,
+      "engine_latency_ms": 54.409,
+      "feature_ms": 40.739,
+      "inference_ms": 9.546,
+      "verification_ms": 9.546,
+      "memory_mb": 469.98,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 38,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.81091,
+      "prediction_details": [
+        {
+          "score": 0.58588,
+          "correct": true,
+          "iou": 0.81091
+        }
+      ],
+      "top_score": 0.58588,
+      "top_bbox": [
+        337.52,
+        391.74,
+        433.07,
+        515.33
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 55.438,
+      "engine_latency_ms": 55.212,
+      "feature_ms": 41.619,
+      "inference_ms": 9.46,
+      "verification_ms": 9.46,
+      "memory_mb": 471.05,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 30,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.67134,
+      "prediction_details": [
+        {
+          "score": 0.59428,
+          "correct": true,
+          "iou": 0.67134
+        }
+      ],
+      "top_score": 0.59428,
+      "top_bbox": [
+        568.46,
+        339.83,
+        681.57,
+        478.05
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 57.782,
+      "engine_latency_ms": 57.574,
+      "feature_ms": 42.645,
+      "inference_ms": 10.705,
+      "verification_ms": 10.705,
+      "memory_mb": 472.58,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 42,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.70972,
+      "prediction_details": [
+        {
+          "score": 0.66263,
+          "correct": true,
+          "iou": 0.70972
+        }
+      ],
+      "top_score": 0.66263,
+      "top_bbox": [
+        439.59,
+        332.07,
+        542.18,
+        457.78
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 57.649,
+      "engine_latency_ms": 57.428,
+      "feature_ms": 42.548,
+      "inference_ms": 10.091,
+      "verification_ms": 10.091,
+      "memory_mb": 473.88,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 36,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.67127,
+      "prediction_details": [
+        {
+          "score": 0.52875,
+          "correct": true,
+          "iou": 0.67127
+        }
+      ],
+      "top_score": 0.52875,
+      "top_bbox": [
+        333.6,
+        396.33,
+        445.57,
+        537.77
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 66.156,
+      "engine_latency_ms": 65.934,
+      "feature_ms": 51.94,
+      "inference_ms": 9.046,
+      "verification_ms": 9.046,
+      "memory_mb": 476.11,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 18,
+      "semantic_evaluations": 0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.71861,
+      "prediction_details": [
+        {
+          "score": 0.62262,
+          "correct": true,
+          "iou": 0.71861
+        }
+      ],
+      "top_score": 0.62262,
+      "top_bbox": [
+        335.9,
+        397.12,
+        439.58,
+        521.54
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 49.98,
+      "engine_latency_ms": 49.79,
+      "feature_ms": 48.935,
+      "inference_ms": 0.716,
+      "verification_ms": 0.0,
+      "memory_mb": 477.86,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 50.958,
+      "engine_latency_ms": 50.752,
+      "feature_ms": 49.08,
+      "inference_ms": 1.104,
+      "verification_ms": 1.104,
+      "memory_mb": 480.48,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 53.088,
+      "engine_latency_ms": 52.895,
+      "feature_ms": 51.914,
+      "inference_ms": 0.821,
+      "verification_ms": 0.0,
+      "memory_mb": 484.88,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 91,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 53.5,
+      "engine_latency_ms": 53.279,
+      "feature_ms": 51.957,
+      "inference_ms": 1.2,
+      "verification_ms": 1.2,
+      "memory_mb": 488.75,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 54.979,
+      "engine_latency_ms": 54.759,
+      "feature_ms": 53.691,
+      "inference_ms": 0.78,
+      "verification_ms": 0.0,
+      "memory_mb": 491.31,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 50.672,
+      "engine_latency_ms": 50.456,
+      "feature_ms": 48.606,
+      "inference_ms": 1.362,
+      "verification_ms": 1.362,
+      "memory_mb": 493.2,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 54.276,
+      "engine_latency_ms": 54.04,
+      "feature_ms": 52.356,
+      "inference_ms": 1.217,
+      "verification_ms": 1.217,
+      "memory_mb": 497.56,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 12,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 54.13,
+      "engine_latency_ms": 53.881,
+      "feature_ms": 52.35,
+      "inference_ms": 1.312,
+      "verification_ms": 1.312,
+      "memory_mb": 502.16,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "not_found",
+      "latency_ms": 53.133,
+      "engine_latency_ms": 52.909,
+      "feature_ms": 52.053,
+      "inference_ms": 0.683,
+      "verification_ms": 0.0,
+      "memory_mb": 505.48,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 90,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 53.069,
+      "engine_latency_ms": 52.825,
+      "feature_ms": 50.885,
+      "inference_ms": 1.392,
+      "verification_ms": 1.392,
+      "memory_mb": 508.5,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 14,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "geometry",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 51.617,
+      "engine_latency_ms": 51.383,
+      "feature_ms": 48.335,
+      "inference_ms": 2.416,
+      "verification_ms": 2.416,
+      "memory_mb": 510.48,
+      "regions": 0,
+      "pixels": 576000,
+      "comparisons": 20,
+      "semantic_evaluations": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": null,
+      "top_bbox": null,
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1149.702,
+      "engine_latency_ms": 1149.468,
+      "feature_ms": 1022.126,
+      "inference_ms": 98.09,
+      "verification_ms": 26.523,
+      "memory_mb": 607.28,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.48117,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.48117,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1117.577,
+      "engine_latency_ms": 1117.384,
+      "feature_ms": 996.349,
+      "inference_ms": 81.785,
+      "verification_ms": 36.739,
+      "memory_mb": 607.33,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78538,
+      "prediction_details": [
+        {
+          "score": 0.50197,
+          "correct": true,
+          "iou": 0.78538
+        }
+      ],
+      "top_score": 0.50197,
+      "top_bbox": [
+        570.0,
+        325.5,
+        669.0,
+        459.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1133.441,
+      "engine_latency_ms": 1133.239,
+      "feature_ms": 1003.958,
+      "inference_ms": 86.755,
+      "verification_ms": 39.929,
+      "memory_mb": 498.16,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.69254,
+      "prediction_details": [
+        {
+          "score": 0.49427,
+          "correct": true,
+          "iou": 0.69254
+        }
+      ],
+      "top_score": 0.49427,
+      "top_bbox": [
+        432.0,
+        319.5,
+        531.0,
+        453.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1099.802,
+      "engine_latency_ms": 1099.605,
+      "feature_ms": 991.197,
+      "inference_ms": 80.051,
+      "verification_ms": 26.096,
+      "memory_mb": 504.81,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80808,
+      "prediction_details": [
+        {
+          "score": 0.52381,
+          "correct": true,
+          "iou": 0.80808
+        }
+      ],
+      "top_score": 0.52381,
+      "top_bbox": [
+        348.0,
+        384.0,
+        447.0,
+        517.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1322.567,
+      "engine_latency_ms": 1322.347,
+      "feature_ms": 1051.208,
+      "inference_ms": 15.038,
+      "verification_ms": 253.465,
+      "memory_mb": 525.69,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.42106,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.42106,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1397.205,
+      "engine_latency_ms": 1396.968,
+      "feature_ms": 1069.926,
+      "inference_ms": 15.066,
+      "verification_ms": 309.137,
+      "memory_mb": 527.17,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 5,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.43686,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45593,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.43772,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44821,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44017,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.47764,
+      "top_bbox": [
+        576.0,
+        334.5,
+        663.0,
+        453.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "found",
+      "latency_ms": 1272.692,
+      "engine_latency_ms": 1272.449,
+      "feature_ms": 1062.366,
+      "inference_ms": 10.153,
+      "verification_ms": 197.435,
+      "memory_mb": 530.61,
+      "regions": 104,
+      "pixels": 515200,
+      "comparisons": 210080,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.51319,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.51319,
+      "top_bbox": [
+        586.5,
+        40.5,
+        630.0,
+        99.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1515.617,
+      "engine_latency_ms": 1515.39,
+      "feature_ms": 1245.002,
+      "inference_ms": 16.9,
+      "verification_ms": 250.836,
+      "memory_mb": 526.48,
+      "regions": 100,
+      "pixels": 512000,
+      "comparisons": 202000,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44105,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.48856,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.48856,
+      "top_bbox": [
+        663.0,
+        417.0,
+        706.5,
+        475.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1402.409,
+      "engine_latency_ms": 1402.113,
+      "feature_ms": 1160.269,
+      "inference_ms": 14.275,
+      "verification_ms": 225.044,
+      "memory_mb": 504.8,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.41303,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.41303,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 1370.046,
+      "engine_latency_ms": 1369.733,
+      "feature_ms": 1081.155,
+      "inference_ms": 14.825,
+      "verification_ms": 270.825,
+      "memory_mb": 513.06,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.65695,
+      "top_bbox": [
+        321.0,
+        202.5,
+        408.0,
+        321.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1393.303,
+      "engine_latency_ms": 1393.029,
+      "feature_ms": 1096.578,
+      "inference_ms": 18.057,
+      "verification_ms": 275.628,
+      "memory_mb": 523.31,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.66667,
+      "best_iou": 0.91185,
+      "prediction_details": [
+        {
+          "score": 0.44783,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45864,
+          "correct": true,
+          "iou": 0.91185
+        }
+      ],
+      "top_score": 0.65226,
+      "top_bbox": [
+        646.5,
+        84.0,
+        733.5,
+        202.5
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1493.666,
+      "engine_latency_ms": 1493.407,
+      "feature_ms": 1291.376,
+      "inference_ms": 14.228,
+      "verification_ms": 185.085,
+      "memory_mb": 507.62,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 5,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.43806,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44074,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44115,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.46001,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45536,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.43806,
+      "top_bbox": [
+        298.5,
+        0.0,
+        342.0,
+        58.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1311.619,
+      "engine_latency_ms": 1311.355,
+      "feature_ms": 1119.687,
+      "inference_ms": 11.268,
+      "verification_ms": 177.473,
+      "memory_mb": 509.39,
+      "regions": 140,
+      "pixels": 534400,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.92885,
+      "prediction_details": [
+        {
+          "score": 0.50456,
+          "correct": true,
+          "iou": 0.92885
+        }
+      ],
+      "top_score": 0.54682,
+      "top_bbox": [
+        562.5,
+        168.0,
+        649.5,
+        286.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "found",
+      "latency_ms": 1450.921,
+      "engine_latency_ms": 1450.586,
+      "feature_ms": 1211.28,
+      "inference_ms": 15.745,
+      "verification_ms": 220.564,
+      "memory_mb": 503.86,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44646,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.61675,
+      "top_bbox": [
+        870.0,
+        213.0,
+        957.0,
+        331.5
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1712.324,
+      "engine_latency_ms": 1711.98,
+      "feature_ms": 1352.788,
+      "inference_ms": 27.038,
+      "verification_ms": 329.382,
+      "memory_mb": 482.19,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44598,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.4524,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.61616,
+      "top_bbox": [
+        673.5,
+        0.0,
+        760.5,
+        118.5
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "warm",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1412.301,
+      "engine_latency_ms": 1412.027,
+      "feature_ms": 1219.548,
+      "inference_ms": 12.423,
+      "verification_ms": 176.971,
+      "memory_mb": 479.84,
+      "regions": 104,
+      "pixels": 515200,
+      "comparisons": 210080,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.45695,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.4962,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.63404,
+      "top_bbox": [
+        0.0,
+        232.5,
+        87.0,
+        351.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1232.8,
+      "engine_latency_ms": 1232.535,
+      "feature_ms": 1116.043,
+      "inference_ms": 85.295,
+      "verification_ms": 28.598,
+      "memory_mb": 479.84,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.48117,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.48117,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1234.169,
+      "engine_latency_ms": 1233.871,
+      "feature_ms": 1103.211,
+      "inference_ms": 87.367,
+      "verification_ms": 40.65,
+      "memory_mb": 479.84,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.78538,
+      "prediction_details": [
+        {
+          "score": 0.50197,
+          "correct": true,
+          "iou": 0.78538
+        }
+      ],
+      "top_score": 0.50197,
+      "top_bbox": [
+        570.0,
+        325.5,
+        669.0,
+        459.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1579.639,
+      "engine_latency_ms": 1569.833,
+      "feature_ms": 1427.356,
+      "inference_ms": 93.809,
+      "verification_ms": 42.367,
+      "memory_mb": 480.17,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.69254,
+      "prediction_details": [
+        {
+          "score": 0.49427,
+          "correct": true,
+          "iou": 0.69254
+        }
+      ],
+      "top_score": 0.49427,
+      "top_bbox": [
+        432.0,
+        319.5,
+        531.0,
+        453.0
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1242.648,
+      "engine_latency_ms": 1242.125,
+      "feature_ms": 1124.235,
+      "inference_ms": 84.915,
+      "verification_ms": 30.094,
+      "memory_mb": 474.28,
+      "regions": 20,
+      "pixels": 256000,
+      "comparisons": 40400,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.80808,
+      "prediction_details": [
+        {
+          "score": 0.52381,
+          "correct": true,
+          "iou": 0.80808
+        }
+      ],
+      "top_score": 0.52381,
+      "top_bbox": [
+        348.0,
+        384.0,
+        447.0,
+        517.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1616.762,
+      "engine_latency_ms": 1616.505,
+      "feature_ms": 1222.909,
+      "inference_ms": 101.437,
+      "verification_ms": 289.183,
+      "memory_mb": 474.31,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.42106,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.42106,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1769.937,
+      "engine_latency_ms": 1769.643,
+      "feature_ms": 1226.742,
+      "inference_ms": 104.928,
+      "verification_ms": 434.793,
+      "memory_mb": 461.0,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 5,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.43686,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45593,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.43772,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44821,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44017,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.47764,
+      "top_bbox": [
+        576.0,
+        334.5,
+        663.0,
+        453.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "absent": true,
+      "status": "found",
+      "latency_ms": 1702.134,
+      "engine_latency_ms": 1701.583,
+      "feature_ms": 1347.828,
+      "inference_ms": 122.522,
+      "verification_ms": 227.89,
+      "memory_mb": 392.61,
+      "regions": 104,
+      "pixels": 515200,
+      "comparisons": 210080,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.51319,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.51319,
+      "top_bbox": [
+        586.5,
+        40.5,
+        630.0,
+        99.0
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1497.858,
+      "engine_latency_ms": 1497.567,
+      "feature_ms": 1184.586,
+      "inference_ms": 99.36,
+      "verification_ms": 210.52,
+      "memory_mb": 392.7,
+      "regions": 100,
+      "pixels": 512000,
+      "comparisons": 202000,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44105,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.48856,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.48856,
+      "top_bbox": [
+        663.0,
+        417.0,
+        706.5,
+        475.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1722.227,
+      "engine_latency_ms": 1721.955,
+      "feature_ms": 1286.749,
+      "inference_ms": 99.72,
+      "verification_ms": 332.613,
+      "memory_mb": 373.09,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.72455,
+      "prediction_details": [
+        {
+          "score": 0.41303,
+          "correct": true,
+          "iou": 0.72455
+        }
+      ],
+      "top_score": 0.41303,
+      "top_bbox": [
+        336.0,
+        381.0,
+        435.0,
+        514.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "not_found",
+      "latency_ms": 1699.42,
+      "engine_latency_ms": 1699.12,
+      "feature_ms": 1281.35,
+      "inference_ms": 126.442,
+      "verification_ms": 288.545,
+      "memory_mb": 381.89,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [],
+      "top_score": 0.65695,
+      "top_bbox": [
+        321.0,
+        202.5,
+        408.0,
+        321.0
+      ],
+      "gt_boxes": [
+        [
+          582,
+          337,
+          670,
+          461
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1567.127,
+      "engine_latency_ms": 1566.718,
+      "feature_ms": 1204.535,
+      "inference_ms": 99.69,
+      "verification_ms": 259.647,
+      "memory_mb": 390.23,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.66667,
+      "best_iou": 0.91185,
+      "prediction_details": [
+        {
+          "score": 0.44783,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45864,
+          "correct": true,
+          "iou": 0.91185
+        }
+      ],
+      "top_score": 0.65226,
+      "top_bbox": [
+        646.5,
+        84.0,
+        733.5,
+        202.5
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1733.087,
+      "engine_latency_ms": 1732.806,
+      "feature_ms": 1390.986,
+      "inference_ms": 99.257,
+      "verification_ms": 239.488,
+      "memory_mb": 390.64,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 5,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.43806,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44074,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.44115,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.46001,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.45536,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.43806,
+      "top_bbox": [
+        298.5,
+        0.0,
+        342.0,
+        58.5
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1576.41,
+      "engine_latency_ms": 1576.136,
+      "feature_ms": 1271.236,
+      "inference_ms": 106.687,
+      "verification_ms": 194.986,
+      "memory_mb": 385.66,
+      "regions": 140,
+      "pixels": 534400,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_positive": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "best_iou": 0.92885,
+      "prediction_details": [
+        {
+          "score": 0.50456,
+          "correct": true,
+          "iou": 0.92885
+        }
+      ],
+      "top_score": 0.54682,
+      "top_bbox": [
+        562.5,
+        168.0,
+        649.5,
+        286.5
+      ],
+      "gt_boxes": [
+        [
+          345,
+          395,
+          429,
+          509
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "calibration",
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "absent": true,
+      "status": "found",
+      "latency_ms": 1584.969,
+      "engine_latency_ms": 1584.681,
+      "feature_ms": 1246.87,
+      "inference_ms": 107.419,
+      "verification_ms": 227.283,
+      "memory_mb": 386.83,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44646,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.61675,
+      "top_bbox": [
+        870.0,
+        213.0,
+        957.0,
+        331.5
+      ],
+      "gt_boxes": [],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1970.405,
+      "engine_latency_ms": 1969.825,
+      "feature_ms": 1463.035,
+      "inference_ms": 120.025,
+      "verification_ms": 383.772,
+      "memory_mb": 397.53,
+      "regions": 140,
+      "pixels": 544000,
+      "comparisons": 282800,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.44598,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.4524,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.61616,
+      "top_bbox": [
+        673.5,
+        0.0,
+        760.5,
+        118.5
+      ],
+      "gt_boxes": [
+        [
+          445,
+          336,
+          526,
+          449
+        ]
+      ],
+      "error": null
+    },
+    {
+      "engine": "bioinspired",
+      "cache_mode": "cold",
+      "split": "evaluation",
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "absent": false,
+      "status": "found",
+      "latency_ms": 1554.074,
+      "engine_latency_ms": 1553.72,
+      "feature_ms": 1237.04,
+      "inference_ms": 141.762,
+      "verification_ms": 171.755,
+      "memory_mb": 397.73,
+      "regions": 104,
+      "pixels": 515200,
+      "comparisons": 210080,
+      "semantic_evaluations": 10,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "n_positive": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "best_iou": null,
+      "prediction_details": [
+        {
+          "score": 0.45695,
+          "correct": false,
+          "iou": 0.0
+        },
+        {
+          "score": 0.4962,
+          "correct": false,
+          "iou": 0.0
+        }
+      ],
+      "top_score": 0.63404,
+      "top_bbox": [
+        0.0,
+        232.5,
+        87.0,
+        351.0
+      ],
+      "gt_boxes": [
+        [
+          351,
+          396,
+          440,
+          516
+        ]
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+%% Arquitectura de componentes por capas.
+flowchart TB
+  subgraph IF["Interfaces"]
+    WEB["app.py<br/>servidor HTTP local"]
+    CLI["detectar.py<br/>CLI de lote"]
+  end
+
+  subgraph DET["Detección (núcleo)"]
+    DETW["DetectorWally<br/>propuesta · refinamiento · fusión"]
+    VER["VerificadorWally<br/>HOG + SVM"]
+    POST["anotar() · panel_pistas()<br/>post-proceso visual"]
+  end
+
+  subgraph DOM["Dominio visual"]
+    SPR["sprite.py<br/>Personaje · WALLY"]
+    ESC["escena.py<br/>escenas + verdad conocida"]
+  end
+
+  subgraph APR["Aprendizaje y evaluación"]
+    ENT["entrenar_verificador.py<br/>negativos difíciles"]
+    EVA["evaluar.py<br/>métricas + ablación"]
+  end
+
+  MOD[("modelo SVM<br/>verificador_wally.yml")]
+  DAT[("escenas PNG + JSON")]
+  OUT[("salidas<br/>anotadas · paneles")]
+
+  WEB --> DETW
+  CLI --> DETW
+  DETW --> VER
+  VER --> MOD
+  DETW --> SPR
+  DETW --> POST
+  POST --> OUT
+  SPR --> ESC
+  ESC --> DAT
+  ENT --> ESC
+  ENT --> VER
+  ENT --> MOD
+  EVA --> DETW
+  EVA --> DAT
+
+  classDef iface fill:#fff5f5,stroke:#d93b3b,color:#16202e
+  classDef core fill:#fff0f0,stroke:#b52d2d,color:#16202e,stroke-width:2px
+  classDef dominio fill:#f3f7fc,stroke:#5b7a99,color:#16202e
+  classDef aprend fill:#f6f3fb,stroke:#7a5b99,color:#16202e
+  classDef dato fill:#f7f7f2,stroke:#8a8a6a,color:#16202e
+  class WEB,CLI iface
+  class DETW,VER,POST core
+  class SPR,ESC dominio
+  class ENT,EVA aprend
+  class MOD,DAT,OUT dato

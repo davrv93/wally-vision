@@ -1,0 +1,4 @@
+numpy>=1.26
+pillow>=10
+# OpenCV 4.x: incluye HOGDescriptor y cv2.ml (SVM). OpenCV 5 los ha movido.
+opencv-python-headless>=4.10,<5

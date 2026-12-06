@@ -1,0 +1,1062 @@
+{
+  "schema": "wallyvision.benchmark.v1",
+  "label": "Benchmark oficial v3 · DINOv2 disponible",
+  "created_at": "2026-11-25T22:27:37-0500",
+  "config": {
+    "engines": [
+      "exhaustive",
+      "appearance",
+      "geometry",
+      "bioinspired"
+    ],
+    "distractor_counts": [
+      100,
+      500,
+      1000,
+      3000
+    ],
+    "seeds": [
+      1101,
+      2202,
+      3303,
+      4404
+    ],
+    "width": 960,
+    "height": 600,
+    "reps": 1,
+    "cache_modes": [
+      "cold",
+      "warm"
+    ],
+    "threshold": 0.4,
+    "include_calibration": true,
+    "absent_fraction": 0.15,
+    "params": {
+      "analysis_width": 1100,
+      "threshold": 0.4,
+      "max_results": 8,
+      "nms_iou": 0.3,
+      "exhaustive": {
+        "scales": 7,
+        "scale_min": 0.55,
+        "scale_max": 1.55,
+        "stride": 7,
+        "nms_iou": 0.3,
+        "preprocessing": "color"
+      },
+      "appearance": {
+        "scales": 5,
+        "scale_min": 0.55,
+        "scale_max": 1.45,
+        "stride": 11,
+        "nms_iou": 0.3,
+        "color_weight": 0.38,
+        "texture_weight": 0.34,
+        "shape_weight": 0.28
+      },
+      "geometry": {
+        "descriptor": "sift",
+        "max_features": 3000,
+        "ratio": 0.85,
+        "min_matches": 6,
+        "ransac_px": 5.0,
+        "nms_iou": 0.35
+      },
+      "embeddings": {
+        "grid_x": 8,
+        "grid_y": 6,
+        "scales": 3,
+        "scale_min": 0.7,
+        "scale_max": 1.35,
+        "nms_iou": 0.3,
+        "batch_size": 8
+      },
+      "bioinspired": {
+        "initial_grid_x": 5,
+        "initial_grid_y": 4,
+        "max_depth": 3,
+        "min_side": 34,
+        "exploration": 0.12,
+        "verify_threshold": 0.5,
+        "verify_budget": 14,
+        "split_threshold": 0.3,
+        "ior_strength": 0.25,
+        "ior_radius": 0.08,
+        "resize_width": 640,
+        "nms_iou": 0.3,
+        "region_budget": 140,
+        "time_budget_ms": 15000,
+        "semantic_budget": 10,
+        "min_template_ncc": 0.32,
+        "min_descriptor": 0.55,
+        "seed": 7,
+        "ablation": "all"
+      },
+      "weights": {
+        "color": 0.3,
+        "texture": 0.22,
+        "shape": 0.16,
+        "semantic": 0.24,
+        "visited": 0.18
+      },
+      "cache_mode": "warm"
+    },
+    "label": "Benchmark oficial v3 · DINOv2 disponible"
+  },
+  "n_scenes": 16,
+  "n_runs": 128,
+  "n_errors": 0,
+  "elapsed_seconds": 227.89,
+  "overall": {
+    "images": 128,
+    "positive_images": 112,
+    "absent_images": 16,
+    "tp": 50,
+    "fp": 64,
+    "fn": 62,
+    "precision": 0.4386,
+    "recall": 0.44643,
+    "f1": 0.44248,
+    "mean_iou_matched": 0.76512,
+    "average_precision": 0.35805,
+    "mAP": null,
+    "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+    "false_positive_rate": 0.49231,
+    "latency_ms": {
+      "n": 128,
+      "median_ms": 316.254,
+      "p95_ms": 1670.49,
+      "std_ms": 556.822,
+      "mean_ms": 542.867,
+      "min_ms": 49.98,
+      "max_ms": 1970.405
+    },
+    "resources": {
+      "regions_median": 8048.0,
+      "pixels_median": 1728000.0,
+      "comparisons_median": 14214592.0,
+      "memory_mb_median": 496.44,
+      "feature_ms_median": 41.179,
+      "inference_ms_median": 207.322
+    }
+  },
+  "by_engine": {
+    "exhaustive": {
+      "label": "A · Exhaustiva multiescala",
+      "combined": {
+        "images": 32,
+        "positive_images": 28,
+        "absent_images": 4,
+        "tp": 8,
+        "fp": 0,
+        "fn": 20,
+        "precision": 1.0,
+        "recall": 0.28571,
+        "f1": 0.44444,
+        "mean_iou_matched": 0.79328,
+        "average_precision": 0.28571,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 32,
+          "median_ms": 280.812,
+          "p95_ms": 282.944,
+          "std_ms": 1.441,
+          "mean_ms": 281.066,
+          "min_ms": 279.124,
+          "max_ms": 284.545
+        },
+        "resources": {
+          "regions_median": 53901.0,
+          "pixels_median": 4032000.0,
+          "comparisons_median": 3069874722.0,
+          "memory_mb_median": 505.96,
+          "feature_ms_median": 0.316,
+          "inference_ms_median": 275.061
+        }
+      },
+      "calibration": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 6,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.42857,
+        "f1": 0.6,
+        "mean_iou_matched": 0.80214,
+        "average_precision": 0.42857,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 280.501,
+          "p95_ms": 283.33,
+          "std_ms": 1.62,
+          "mean_ms": 280.985,
+          "min_ms": 279.124,
+          "max_ms": 284.545
+        },
+        "resources": {
+          "regions_median": 53901.0,
+          "pixels_median": 4032000.0,
+          "comparisons_median": 3069874722.0,
+          "memory_mb_median": 505.96,
+          "feature_ms_median": 0.315,
+          "inference_ms_median": 274.991
+        }
+      },
+      "evaluation": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 12,
+        "precision": 1.0,
+        "recall": 0.14286,
+        "f1": 0.25,
+        "mean_iou_matched": 0.76671,
+        "average_precision": 0.14286,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 280.945,
+          "p95_ms": 282.909,
+          "std_ms": 1.285,
+          "mean_ms": 281.147,
+          "min_ms": 279.261,
+          "max_ms": 282.968
+        },
+        "resources": {
+          "regions_median": 53901.0,
+          "pixels_median": 4032000.0,
+          "comparisons_median": 3069874722.0,
+          "memory_mb_median": 505.97,
+          "feature_ms_median": 0.316,
+          "inference_ms_median": 275.061
+        }
+      },
+      "errors": 0,
+      "cache": {
+        "warm": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 4,
+            "fp": 0,
+            "fn": 10,
+            "precision": 1.0,
+            "recall": 0.28571,
+            "f1": 0.44444,
+            "mean_iou_matched": 0.79328,
+            "average_precision": 0.28571,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.0,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 281.087,
+              "p95_ms": 282.936,
+              "std_ms": 1.438,
+              "mean_ms": 281.052,
+              "min_ms": 279.14,
+              "max_ms": 282.968
+            },
+            "resources": {
+              "regions_median": 53901.0,
+              "pixels_median": 4032000.0,
+              "comparisons_median": 3069874722.0,
+              "memory_mb_median": 495.24,
+              "feature_ms_median": 0.331,
+              "inference_ms_median": 275.169
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 281.087,
+            "p95_ms": 282.936,
+            "std_ms": 1.438,
+            "mean_ms": 281.052,
+            "min_ms": 279.14,
+            "max_ms": 282.968
+          }
+        },
+        "cold": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 4,
+            "fp": 0,
+            "fn": 10,
+            "precision": 1.0,
+            "recall": 0.28571,
+            "f1": 0.44444,
+            "mean_iou_matched": 0.79328,
+            "average_precision": 0.28571,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.0,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 280.812,
+              "p95_ms": 283.303,
+              "std_ms": 1.49,
+              "mean_ms": 281.08,
+              "min_ms": 279.124,
+              "max_ms": 284.545
+            },
+            "resources": {
+              "regions_median": 53901.0,
+              "pixels_median": 4032000.0,
+              "comparisons_median": 3069874722.0,
+              "memory_mb_median": 509.11,
+              "feature_ms_median": 0.307,
+              "inference_ms_median": 275.061
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 280.812,
+            "p95_ms": 283.303,
+            "std_ms": 1.49,
+            "mean_ms": 281.08,
+            "min_ms": 279.124,
+            "max_ms": 284.545
+          }
+        }
+      }
+    },
+    "appearance": {
+      "label": "B · Atención cromática y textura",
+      "combined": {
+        "images": 32,
+        "positive_images": 28,
+        "absent_images": 4,
+        "tp": 16,
+        "fp": 26,
+        "fn": 12,
+        "precision": 0.38095,
+        "recall": 0.57143,
+        "f1": 0.45714,
+        "mean_iou_matched": 0.7591,
+        "average_precision": 0.4979,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.56522,
+        "latency_ms": {
+          "n": 32,
+          "median_ms": 370.658,
+          "p95_ms": 384.675,
+          "std_ms": 17.47,
+          "mean_ms": 372.333,
+          "min_ms": 347.963,
+          "max_ms": 453.955
+        },
+        "resources": {
+          "regions_median": 15956.0,
+          "pixels_median": 2880000.0,
+          "comparisons_median": 28146384.0,
+          "memory_mb_median": 542.61,
+          "feature_ms_median": 6.449,
+          "inference_ms_median": 358.163
+        }
+      },
+      "calibration": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 10,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.625,
+        "recall": 0.71429,
+        "f1": 0.66667,
+        "mean_iou_matched": 0.75603,
+        "average_precision": 0.67347,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.33333,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 369.514,
+          "p95_ms": 399.738,
+          "std_ms": 23.142,
+          "mean_ms": 373.921,
+          "min_ms": 347.963,
+          "max_ms": 453.955
+        },
+        "resources": {
+          "regions_median": 15956.0,
+          "pixels_median": 2880000.0,
+          "comparisons_median": 28146384.0,
+          "memory_mb_median": 542.1,
+          "feature_ms_median": 6.631,
+          "inference_ms_median": 356.414
+        }
+      },
+      "evaluation": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 6,
+        "fp": 20,
+        "fn": 8,
+        "precision": 0.23077,
+        "recall": 0.42857,
+        "f1": 0.3,
+        "mean_iou_matched": 0.76421,
+        "average_precision": 0.33929,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.71429,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 371.508,
+          "p95_ms": 383.193,
+          "std_ms": 9.478,
+          "mean_ms": 370.745,
+          "min_ms": 354.684,
+          "max_ms": 388.355
+        },
+        "resources": {
+          "regions_median": 15956.0,
+          "pixels_median": 2880000.0,
+          "comparisons_median": 28146384.0,
+          "memory_mb_median": 544.03,
+          "feature_ms_median": 6.344,
+          "inference_ms_median": 360.488
+        }
+      },
+      "errors": 0,
+      "cache": {
+        "warm": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 8,
+            "fp": 13,
+            "fn": 6,
+            "precision": 0.38095,
+            "recall": 0.57143,
+            "f1": 0.45714,
+            "mean_iou_matched": 0.7591,
+            "average_precision": 0.4979,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.56522,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 368.882,
+              "p95_ms": 398.973,
+              "std_ms": 23.386,
+              "mean_ms": 373.054,
+              "min_ms": 347.963,
+              "max_ms": 453.955
+            },
+            "resources": {
+              "regions_median": 15956.0,
+              "pixels_median": 2880000.0,
+              "comparisons_median": 28146384.0,
+              "memory_mb_median": 546.25,
+              "feature_ms_median": 6.479,
+              "inference_ms_median": 356.142
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 368.882,
+            "p95_ms": 398.973,
+            "std_ms": 23.386,
+            "mean_ms": 373.054,
+            "min_ms": 347.963,
+            "max_ms": 453.955
+          }
+        },
+        "cold": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 8,
+            "fp": 13,
+            "fn": 6,
+            "precision": 0.38095,
+            "recall": 0.57143,
+            "f1": 0.45714,
+            "mean_iou_matched": 0.7591,
+            "average_precision": 0.4979,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.56522,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 372.09,
+              "p95_ms": 383.338,
+              "std_ms": 9.097,
+              "mean_ms": 371.613,
+              "min_ms": 355.137,
+              "max_ms": 388.355
+            },
+            "resources": {
+              "regions_median": 15956.0,
+              "pixels_median": 2880000.0,
+              "comparisons_median": 28146384.0,
+              "memory_mb_median": 537.29,
+              "feature_ms_median": 6.18,
+              "inference_ms_median": 360.547
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 372.09,
+            "p95_ms": 383.338,
+            "std_ms": 9.097,
+            "mean_ms": 371.613,
+            "min_ms": 355.137,
+            "max_ms": 388.355
+          }
+        }
+      }
+    },
+    "geometry": {
+      "label": "C · Correspondencia geométrica",
+      "combined": {
+        "images": 32,
+        "positive_images": 28,
+        "absent_images": 4,
+        "tp": 10,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1.0,
+        "recall": 0.35714,
+        "f1": 0.52632,
+        "mean_iou_matched": 0.71637,
+        "average_precision": 0.35714,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 32,
+          "median_ms": 53.317,
+          "p95_ms": 63.988,
+          "std_ms": 4.17,
+          "mean_ms": 54.353,
+          "min_ms": 49.98,
+          "max_ms": 66.156
+        },
+        "resources": {
+          "regions_median": 0.0,
+          "pixels_median": 576000.0,
+          "comparisons_median": 25.0,
+          "memory_mb_median": 469.38,
+          "feature_ms_median": 49.281,
+          "inference_ms_median": 1.34
+        }
+      },
+      "calibration": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 6,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.42857,
+        "f1": 0.6,
+        "mean_iou_matched": 0.73362,
+        "average_precision": 0.42857,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 53.827,
+          "p95_ms": 64.723,
+          "std_ms": 5.164,
+          "mean_ms": 55.167,
+          "min_ms": 49.98,
+          "max_ms": 66.156
+        },
+        "resources": {
+          "regions_median": 0.0,
+          "pixels_median": 576000.0,
+          "comparisons_median": 34.0,
+          "memory_mb_median": 466.33,
+          "feature_ms_median": 49.368,
+          "inference_ms_median": 1.315
+        }
+      },
+      "evaluation": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.28571,
+        "f1": 0.44444,
+        "mean_iou_matched": 0.6905,
+        "average_precision": 0.28571,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.0,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 52.957,
+          "p95_ms": 58.155,
+          "std_ms": 2.801,
+          "mean_ms": 53.539,
+          "min_ms": 50.469,
+          "max_ms": 59.276
+        },
+        "resources": {
+          "regions_median": 0.0,
+          "pixels_median": 576000.0,
+          "comparisons_median": 17.0,
+          "memory_mb_median": 470.67,
+          "feature_ms_median": 49.264,
+          "inference_ms_median": 1.377
+        }
+      },
+      "errors": 0,
+      "cache": {
+        "warm": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 5,
+            "fp": 0,
+            "fn": 9,
+            "precision": 1.0,
+            "recall": 0.35714,
+            "f1": 0.52632,
+            "mean_iou_matched": 0.71637,
+            "average_precision": 0.35714,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.0,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 52.447,
+              "p95_ms": 63.895,
+              "std_ms": 4.605,
+              "mean_ms": 54.266,
+              "min_ms": 50.247,
+              "max_ms": 64.245
+            },
+            "resources": {
+              "regions_median": 0.0,
+              "pixels_median": 576000.0,
+              "comparisons_median": 25.0,
+              "memory_mb_median": 446.74,
+              "feature_ms_median": 49.281,
+              "inference_ms_median": 1.366
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 52.447,
+            "p95_ms": 63.895,
+            "std_ms": 4.605,
+            "mean_ms": 54.266,
+            "min_ms": 50.247,
+            "max_ms": 64.245
+          }
+        },
+        "cold": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 5,
+            "fp": 0,
+            "fn": 9,
+            "precision": 1.0,
+            "recall": 0.35714,
+            "f1": 0.52632,
+            "mean_iou_matched": 0.71637,
+            "average_precision": 0.35714,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.0,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 53.815,
+              "p95_ms": 59.876,
+              "std_ms": 3.835,
+              "mean_ms": 54.439,
+              "min_ms": 49.98,
+              "max_ms": 66.156
+            },
+            "resources": {
+              "regions_median": 0.0,
+              "pixels_median": 576000.0,
+              "comparisons_median": 25.0,
+              "memory_mb_median": 486.81,
+              "feature_ms_median": 49.983,
+              "inference_ms_median": 1.337
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 53.815,
+            "p95_ms": 59.876,
+            "std_ms": 3.835,
+            "mean_ms": 54.439,
+            "min_ms": 49.98,
+            "max_ms": 66.156
+          }
+        }
+      }
+    },
+    "bioinspired": {
+      "label": "E · WallyVision bioinspirado",
+      "combined": {
+        "images": 32,
+        "positive_images": 28,
+        "absent_images": 4,
+        "tp": 16,
+        "fp": 38,
+        "fn": 12,
+        "precision": 0.2963,
+        "recall": 0.57143,
+        "f1": 0.39024,
+        "mean_iou_matched": 0.78754,
+        "average_precision": 0.35602,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.65517,
+        "latency_ms": {
+          "n": 32,
+          "median_ms": 1472.293,
+          "p95_ms": 1749.669,
+          "std_ms": 217.839,
+          "mean_ms": 1463.714,
+          "min_ms": 1099.802,
+          "max_ms": 1970.405
+        },
+        "resources": {
+          "regions_median": 140.0,
+          "pixels_median": 539200.0,
+          "comparisons_median": 282800.0,
+          "memory_mb_median": 480.0,
+          "feature_ms_median": 1207.908,
+          "inference_ms_median": 86.025
+        }
+      },
+      "calibration": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 10,
+        "fp": 12,
+        "fn": 4,
+        "precision": 0.45455,
+        "recall": 0.71429,
+        "f1": 0.55556,
+        "mean_iou_matched": 0.77758,
+        "average_precision": 0.55844,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.5,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 1399.807,
+          "p95_ms": 1734.155,
+          "std_ms": 206.288,
+          "mean_ms": 1434.921,
+          "min_ms": 1117.577,
+          "max_ms": 1769.937
+        },
+        "resources": {
+          "regions_median": 140.0,
+          "pixels_median": 544000.0,
+          "comparisons_median": 282800.0,
+          "memory_mb_median": 491.85,
+          "feature_ms_median": 1139.978,
+          "inference_ms_median": 86.331
+        }
+      },
+      "evaluation": {
+        "images": 16,
+        "positive_images": 14,
+        "absent_images": 2,
+        "tp": 6,
+        "fp": 26,
+        "fn": 8,
+        "precision": 0.1875,
+        "recall": 0.42857,
+        "f1": 0.26087,
+        "mean_iou_matched": 0.80416,
+        "average_precision": 0.27551,
+        "mAP": null,
+        "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+        "false_positive_rate": 0.76471,
+        "latency_ms": {
+          "n": 16,
+          "median_ms": 1506.737,
+          "p95_ms": 1792.417,
+          "std_ms": 231.835,
+          "mean_ms": 1492.507,
+          "min_ms": 1099.802,
+          "max_ms": 1970.405
+        },
+        "resources": {
+          "regions_median": 104.0,
+          "pixels_median": 515200.0,
+          "comparisons_median": 210080.0,
+          "memory_mb_median": 480.0,
+          "feature_ms_median": 1228.294,
+          "inference_ms_median": 85.835
+        }
+      },
+      "errors": 0,
+      "cache": {
+        "warm": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 8,
+            "fp": 19,
+            "fn": 6,
+            "precision": 0.2963,
+            "recall": 0.57143,
+            "f1": 0.39024,
+            "mean_iou_matched": 0.78754,
+            "average_precision": 0.35602,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.65517,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 1381.675,
+              "p95_ms": 1564.794,
+              "std_ms": 165.807,
+              "mean_ms": 1347.199,
+              "min_ms": 1099.802,
+              "max_ms": 1712.324
+            },
+            "resources": {
+              "regions_median": 140.0,
+              "pixels_median": 539200.0,
+              "comparisons_median": 282800.0,
+              "memory_mb_median": 511.22,
+              "feature_ms_median": 1088.867,
+              "inference_ms_median": 15.405
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 1381.675,
+            "p95_ms": 1564.794,
+            "std_ms": 165.807,
+            "mean_ms": 1347.199,
+            "min_ms": 1099.802,
+            "max_ms": 1712.324
+          }
+        },
+        "cold": {
+          "metrics": {
+            "images": 16,
+            "positive_images": 14,
+            "absent_images": 2,
+            "tp": 8,
+            "fp": 19,
+            "fn": 6,
+            "precision": 0.2963,
+            "recall": 0.57143,
+            "f1": 0.39024,
+            "mean_iou_matched": 0.78754,
+            "average_precision": 0.35602,
+            "mAP": null,
+            "mAP_note": "Solo existe una clase de objetivo (wally); mAP no es informativo y se reporta null.",
+            "false_positive_rate": 0.65517,
+            "latency_ms": {
+              "n": 16,
+              "median_ms": 1582.304,
+              "p95_ms": 1820.054,
+              "std_ms": 204.003,
+              "mean_ms": 1580.229,
+              "min_ms": 1232.8,
+              "max_ms": 1970.405
+            },
+            "resources": {
+              "regions_median": 140.0,
+              "pixels_median": 539200.0,
+              "comparisons_median": 282800.0,
+              "memory_mb_median": 395.12,
+              "feature_ms_median": 1241.955,
+              "inference_ms_median": 100.578
+            }
+          },
+          "latency_ms": {
+            "n": 16,
+            "median_ms": 1582.304,
+            "p95_ms": 1820.054,
+            "std_ms": 204.003,
+            "mean_ms": 1580.229,
+            "min_ms": 1232.8,
+            "max_ms": 1970.405
+          }
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "n100_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 100,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n100_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 100,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n100_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 100,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n100_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 100,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n500_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 500,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n500_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 500,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n500_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 500,
+      "split": "evaluation",
+      "absent": true
+    },
+    {
+      "scene_id": "n500_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 500,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n1000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 1000,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n1000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 1000,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n1000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 1000,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n1000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 1000,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n3000_s1101_r0",
+      "seed": 1101,
+      "n_distractors": 3000,
+      "split": "calibration",
+      "absent": false
+    },
+    {
+      "scene_id": "n3000_s2202_r0",
+      "seed": 2202,
+      "n_distractors": 3000,
+      "split": "calibration",
+      "absent": true
+    },
+    {
+      "scene_id": "n3000_s3303_r0",
+      "seed": 3303,
+      "n_distractors": 3000,
+      "split": "evaluation",
+      "absent": false
+    },
+    {
+      "scene_id": "n3000_s4404_r0",
+      "seed": 4404,
+      "n_distractors": 3000,
+      "split": "evaluation",
+      "absent": false
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "opencv": "4.10.0",
+    "numpy": "2.1.3",
+    "platform": "macOS-15.1-arm64-arm-64bit",
+    "cpu_count": 12,
+    "dinov2": {
+      "name": "DINOv2 Small (ONNX, ONNX Runtime CPU)",
+      "available": true,
+      "loaded": true,
+      "model_path": "/Users/david.roncal/Downloads/mi proyecto/wallyvision-ai-lab/models/dinov2-small.onnx",
+      "size_mb": 84.4,
+      "cache": {
+        "entries": 11,
+        "capacity": 256,
+        "hits": 0,
+        "misses": 11,
+        "hit_rate": 0.0
+      },
+      "load_error": null,
+      "download_hint": null
+    },
+    "model_warmup_ms": 631.5
+  },
+  "methodology": {
+    "split": "Primeras seeds = calibración, resto = evaluación. Las etiquetas solo se usan aquí, nunca en los motores.",
+    "match": "Una detección aceptada es TP si IoU ≥ 0,5 con el objetivo. Detecciones adicionales = FP; objetivo no detectado = FN.",
+    "absent_scenes": "Escenas sin objetivo detectan falsos positivos.",
+    "ap": "AP por interpolación de todos los puntos sobre predicciones aceptadas de la clase wally.",
+    "latency": "Tiempo de pared medido en el backend; la animación de la UI no altera la medición."
+  }
+}

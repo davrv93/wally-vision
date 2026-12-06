@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.pytest_cache/
+.uv-cache/
+# Node
+frontend/node_modules/
+frontend/dist/
+.npm-cache/
+# Runtime data
+backend/data/uploads/
+backend/data/benchmarks/
+backend/data/wallyvision.sqlite3*
+models/*.onnx
+models/*.part
+# Reports large artifacts
+reports/**/scenes/
+reports/**/*.png
+reports/**/*.csv
+# OS
+.DS_Store
+*.log

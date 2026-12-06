@@ -1,0 +1,31 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: wallyvision-backend:local
+    ports:
+      - "8000:8000"
+    volumes:
+      - wally_data:/app/backend/data
+      - ./models:/app/models
+    environment:
+      WALLYVISION_MODEL_DIR: /app/models
+      WALLYVISION_MAX_UPLOAD_MB: "16"
+      WALLYVISION_MAX_PIXELS: "40000000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: wallyvision-frontend:local
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  wally_data:

@@ -1,0 +1,111 @@
+%% Diagrama de clases de ¿Dónde está Wally?
+%% Fuente editable: GitHub/GitLab/VS Code la renderizan; también mermaid-cli.
+classDiagram
+  direction TB
+
+  class Personaje {
+    <<dataclass>>
+    +piel: tuple
+    +pelo: tuple
+    +camisa_a: tuple
+    +camisa_b: tuple
+    +patron: str
+    +gorro: str
+    +gafas: bool
+    +baston: bool
+    +ancho: float
+  }
+
+  class WALLY {
+    <<instancia>>
+    gorro = "bobble"
+    patron = "rayas_h"
+    gafas = True
+  }
+
+  class GeneradorEscena {
+    <<utility>>
+    +generar_escena(...) dict
+    +generar_dataset(...) list
+    +personaje_aleatorio(rng, dificil) Personaje
+    +dibujar_personaje(cfg, alto) Image
+  }
+
+  class DetectorWally {
+    -pesos: tuple
+    -angulos: tuple
+    -n_escalas: int
+    -modo_fusion: str
+    -usar_verificador: bool
+    -_cache: dict
+    +analizar(bgr, top_k, mapa_fusion)
+    +detectar(bgr, top_k) list
+    -_mapas(bgr, region) dict
+    -_peaks(m, c_n, umbral_rel, limite) list
+    -_refinar_candidato(feat, centro, alto_est)
+    -_layout_alineado(bgr, caja, radio) float
+  }
+
+  class Deteccion {
+    <<dataclass>>
+    +x0, y0, x1, y1: int
+    +puntaje: float
+    +p_forma, p_color: float
+    +p_layout, p_verif: float
+    +coherencia: float
+    +periodo, alto: float
+    +caja() tuple
+    +centro() tuple
+    +iou(otra) float
+  }
+
+  class VerificadorWally {
+    -hog: HOGDescriptor
+    -svm: SVM
+    -signo: float
+    +caracteristicas(recorte) ndarray
+    +entrenar(X, y, C) dict
+    +margen(recorte) float
+    +puntuar(recorte) float
+  }
+
+  class Caso {
+    <<dataclass>>
+    +escena: str
+    +rango: int
+    +iou: float
+    +puntaje: float
+    +tiempo: float
+    +acierto1() bool
+    +acierto3() bool
+  }
+
+  class Evaluador {
+    <<utility>>
+    +evaluar_carpeta(...) list
+    +resumir(casos) dict
+    +variantes() dict
+  }
+
+  class CLI {
+    <<script>>
+    +procesar(ruta, detector, args) dict
+    +main() int
+  }
+
+  class Handler {
+    <<app web>>
+    +do_GET()
+    +do_POST()
+    -_enviar(codigo, cuerpo, tipo)
+  }
+
+  WALLY --|> Personaje
+  GeneradorEscena ..> Personaje : dibuja
+  DetectorWally ..> WALLY : plantilla
+  DetectorWally "1" --> "*" Deteccion : crea
+  DetectorWally --> "0..1" VerificadorWally : consulta
+  Evaluador --> DetectorWally : evalúa
+  Evaluador ..> Caso : agrega
+  CLI --> DetectorWally : usa
+  Handler --> DetectorWally : usa

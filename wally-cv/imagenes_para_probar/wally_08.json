@@ -1,0 +1,15 @@
+{
+  "imagen": "wally_08.png",
+  "semilla": 908,
+  "ancho": 1600,
+  "alto": 1000,
+  "dificultad": "dificil",
+  "n_personajes": 59,
+  "ocluido": false,
+  "objetivo": {
+    "x0": 797,
+    "y0": 363,
+    "x1": 849,
+    "y1": 473
+  }
+}

@@ -1,0 +1,20 @@
+%% Secuencia de una detección.
+sequenceDiagram
+  autonumber
+  actor U as Usuario
+  participant UI as App web / CLI
+  participant D as DetectorWally
+  participant V as VerificadorWally
+
+  U->>UI: imagen (arrastrar o ruta)
+  UI->>D: analizar(bgr, top_k)
+  D->>D: reducir a 960 px + características (bordes, rojo, blanco)
+  D->>D: mapas de forma (multi-escala) × pista de rayas
+  D->>D: picos → candidatos
+  D->>D: periodo de rayas → alto estimado (alto ≈ 10 × periodo)
+  D->>D: refinamiento 3 escalas × 3 ángulos
+  D->>V: puntuar(recorte) sobre los 36 mejores
+  V-->>D: probabilidad HOG + SVM
+  D->>D: fusión + NMS (IoU y distancia entre centros)
+  D-->>UI: lista de Deteccion ordenada
+  UI->>U: «Wally es el candidato n.º 1» + cajas

@@ -1,0 +1,215 @@
+{
+  "completo": {
+    "resumen": {
+      "n": 20,
+      "acierto@1": 0.95,
+      "acierto@3": 0.95,
+      "iou_medio": 0.7747097468357964,
+      "posicion_media": 1.15,
+      "tiempo_medio": 4.943881814531051,
+      "puntaje_medio": 0.33767034367760895
+    },
+    "casos": [
+      {
+        "escena": "escena_001",
+        "rango": 1,
+        "iou": 0.6799065420560748,
+        "puntaje": 0.2927904867547054,
+        "tiempo": 6.241564291995019,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_002",
+        "rango": 1,
+        "iou": 0.7893356643356644,
+        "puntaje": 0.35408479381123903,
+        "tiempo": 5.228738542005885,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_003",
+        "rango": 1,
+        "iou": 0.7182916307161346,
+        "puntaje": 0.4225633164486377,
+        "tiempo": 5.9908890829537995,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_004",
+        "rango": 1,
+        "iou": 0.8,
+        "puntaje": 0.40955711553943125,
+        "tiempo": 4.692068082978949,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_005",
+        "rango": 1,
+        "iou": 0.8716707021791767,
+        "puntaje": 0.32038549158979446,
+        "tiempo": 3.204743000038434,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": true
+      },
+      {
+        "escena": "escena_006",
+        "rango": 1,
+        "iou": 0.6278140885984024,
+        "puntaje": 0.2118145762441888,
+        "tiempo": 4.558591292006895,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_007",
+        "rango": null,
+        "iou": 0.0,
+        "puntaje": 0.19106708189234267,
+        "tiempo": 5.705007333948743,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_008",
+        "rango": 1,
+        "iou": 0.7936507936507936,
+        "puntaje": 0.3826854704732412,
+        "tiempo": 5.4094043749501,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_009",
+        "rango": 1,
+        "iou": 0.8912037037037037,
+        "puntaje": 0.364481689903926,
+        "tiempo": 5.64193158299895,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_010",
+        "rango": 1,
+        "iou": 0.8,
+        "puntaje": 0.4134397476296375,
+        "tiempo": 4.391967915988062,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": true
+      },
+      {
+        "escena": "escena_011",
+        "rango": 1,
+        "iou": 0.7815475160117709,
+        "puntaje": 0.3126806150831363,
+        "tiempo": 5.823951374972239,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_012",
+        "rango": 1,
+        "iou": 0.7815475160117709,
+        "puntaje": 0.32544604778973507,
+        "tiempo": 4.310191832948476,
+        "n_detecciones": 3,
+        "dificultad": "normal",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_001",
+        "rango": 1,
+        "iou": 0.8064516129032258,
+        "puntaje": 0.3695018975570788,
+        "tiempo": 3.4893908749800175,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_002",
+        "rango": 1,
+        "iou": 0.7787011388119421,
+        "puntaje": 0.311379238007363,
+        "tiempo": 5.541827291948721,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_003",
+        "rango": 1,
+        "iou": 0.821969696969697,
+        "puntaje": 0.41303436480405126,
+        "tiempo": 4.454914666013792,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_004",
+        "rango": 1,
+        "iou": 0.7975746268656716,
+        "puntaje": 0.39047562357158516,
+        "tiempo": 5.47354949999135,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": true
+      },
+      {
+        "escena": "escena_005",
+        "rango": 1,
+        "iou": 0.8036010424070126,
+        "puntaje": 0.3535053934744341,
+        "tiempo": 5.739648624963593,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_006",
+        "rango": 1,
+        "iou": 0.7006655873358518,
+        "puntaje": 0.313116319564777,
+        "tiempo": 4.519837999949232,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": true
+      },
+      {
+        "escena": "escena_007",
+        "rango": 1,
+        "iou": 0.6933287950987066,
+        "puntaje": 0.2675159607356808,
+        "tiempo": 4.916736415994819,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": false
+      },
+      {
+        "escena": "escena_008",
+        "rango": 1,
+        "iou": 0.7822245322245323,
+        "puntaje": 0.33388164267719384,
+        "tiempo": 3.542682208993938,
+        "n_detecciones": 3,
+        "dificultad": "dificil",
+        "ocluido": true
+      }
+    ]
+  }
+}

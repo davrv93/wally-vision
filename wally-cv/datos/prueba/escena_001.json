@@ -1,0 +1,15 @@
+{
+  "imagen": "escena_001.png",
+  "semilla": 1,
+  "ancho": 1600,
+  "alto": 1000,
+  "dificultad": "normal",
+  "n_personajes": 59,
+  "ocluido": false,
+  "objetivo": {
+    "x0": 913.7,
+    "y0": 666.7,
+    "x1": 1009.7,
+    "y1": 829.7
+  }
+}

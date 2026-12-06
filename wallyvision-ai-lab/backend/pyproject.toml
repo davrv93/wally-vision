@@ -1,0 +1,9 @@
+[project]
+name = "wallyvision-backend"
+version = "1.0.0"
+description = "WallyVision AI Lab — reproducible visual search engines and benchmark API"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

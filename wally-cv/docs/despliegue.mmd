@@ -1,0 +1,13 @@
+%% Vista de despliegue: todo en un equipo, sin red.
+flowchart LR
+  NAV["Navegador<br/>127.0.0.1:8765+"]
+  SRV["Proceso Python<br/>http.server · 1 hilo por petición"]
+  LIC["Librerías del entorno<br/>OpenCV 4 · NumPy · Pillow"]
+  FS[("Disco local<br/>escenas · modelo · salidas")]
+
+  NAV <-->|"HTTP local<br/>JSON + imagen base64"| SRV
+  SRV --> LIC
+  LIC --> FS
+
+  classDef caja fill:#f3f7fc,stroke:#5b7a99,color:#16202e
+  class NAV,SRV,LIC caja

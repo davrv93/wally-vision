@@ -1,0 +1,7550 @@
+{
+  "schema": "wallyvision.samples.v1",
+  "generator": "Python/OpenCV procedural generator",
+  "samples": [
+    {
+      "sample_id": "demo01",
+      "name": "Playa de distracciones",
+      "seed": 123,
+      "n_distractors": 150,
+      "split": "demo",
+      "scene_id": "smp-demo01-scene",
+      "target_id": "smp-demo01-target",
+      "scene": "demo/demo_01_seed123.png",
+      "target": "demo/target_reference.png",
+      "labels": {
+        "schema": "wallyvision.synthetic.v1",
+        "seed": 123,
+        "image_width": 1280,
+        "image_height": 800,
+        "n_distractors": 150,
+        "n_targets": 1,
+        "absent": false,
+        "split": "demo",
+        "config": {
+          "occlusion": 0.35,
+          "rotation": true,
+          "lighting": 0.06,
+          "scale_variation": 0.25,
+          "noise": 2.0,
+          "blur": 0.35,
+          "similar_distractors": 0.2
+        },
+        "targets": [
+          {
+            "class": "wally",
+            "bbox": [
+              964,
+              50,
+              1073,
+              208
+            ]
+          }
+        ],
+        "objects": [
+          {
+            "class": "distractor",
+            "bbox": [
+              728,
+              709,
+              772,
+              753
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              25,
+              556,
+              77,
+              608
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1158,
+              350,
+              1201,
+              393
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              489,
+              88,
+              544,
+              143
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              604,
+              406,
+              672,
+              474
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              135,
+              147,
+              194,
+              206
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              65,
+              170,
+              119,
+              224
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              468,
+              591,
+              508,
+              631
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              411,
+              525,
+              470,
+              584
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1102,
+              146,
+              1160,
+              204
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              818,
+              237,
+              871,
+              290
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1020,
+              359,
+              1082,
+              421
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              927,
+              359,
+              970,
+              402
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1152,
+              393,
+              1200,
+              441
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              113,
+              608,
+              163,
+              658
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              516,
+              715,
+              559,
+              758
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              278,
+              496,
+              315,
+              533
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              599,
+              730,
+              636,
+              767
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              591,
+              180,
+              660,
+              249
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1095,
+              206,
+              1132,
+              243
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1149,
+              294,
+              1188,
+              333
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1175,
+              451,
+              1230,
+              506
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              508,
+              221,
+              582,
+              295
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              630,
+              123,
+              699,
+              192
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              468,
+              432,
+              511,
+              475
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              95,
+              301,
+              136,
+              342
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1049,
+              105,
+              1098,
+              154
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              18,
+              174,
+              57,
+              213
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              242,
+              480,
+              283,
+              521
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              191,
+              699,
+              241,
+              749
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              488,
+              136,
+              524,
+              172
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              649,
+              714,
+              716,
+              781
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              674,
+              463,
+              718,
+              507
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              741,
+              445,
+              794,
+              498
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              338,
+              205,
+              400,
+              267
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              529,
+              377,
+              591,
+              439
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              595,
+              661,
+              637,
+              703
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              911,
+              405,
+              974,
+              468
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              437,
+              253,
+              472,
+              288
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              806,
+              320,
+              858,
+              372
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              643,
+              326,
+              702,
+              385
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              882,
+              225,
+              931,
+              274
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              927,
+              600,
+              973,
+              646
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              450,
+              99,
+              490,
+              139
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              111,
+              429,
+              150,
+              468
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              885,
+              681,
+              939,
+              735
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1052,
+              438,
+              1106,
+              492
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              12,
+              602,
+              53,
+              643
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1136,
+              498,
+              1193,
+              555
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1209,
+              675,
+              1262,
+              728
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              370,
+              115,
+              434,
+              179
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1007,
+              546,
+              1061,
+              600
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              992,
+              188,
+              1051,
+              247
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              295,
+              158,
+              338,
+              201
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              18,
+              489,
+              71,
+              542
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              104,
+              661,
+              168,
+              725
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              755,
+              336,
+              795,
+              376
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1213,
+              719,
+              1267,
+              773
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              37,
+              364,
+              98,
+              425
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              104,
+              128,
+              139,
+              163
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              393,
+              195,
+              440,
+              242
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              255,
+              385,
+              305,
+              435
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              620,
+              527,
+              668,
+              575
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              63,
+              463,
+              105,
+              505
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              433,
+              346,
+              478,
+              391
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              923,
+              482,
+              983,
+              542
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              667,
+              399,
+              712,
+              444
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              489,
+              305,
+              538,
+              354
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1212,
+              139,
+              1266,
+              193
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              409,
+              311,
+              450,
+              352
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              338,
+              341,
+              381,
+              384
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              856,
+              167,
+              914,
+              225
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              335,
+              591,
+              402,
+              658
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              483,
+              518,
+              542,
+              577
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1139,
+              661,
+              1204,
+              726
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              26,
+              684,
+              67,
+              725
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              931,
+              660,
+              982,
+              711
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              726,
+              389,
+              764,
+              427
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              930,
+              466,
+              963,
+              499
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              781,
+              172,
+              845,
+              236
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              664,
+              11,
+              722,
+              69
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              381,
+              693,
+              437,
+              749
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              979,
+              65,
+              1022,
+              108
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              626,
+              102,
+              666,
+              142
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              958,
+              446,
+              992,
+              480
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              143,
+              82,
+              193,
+              132
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              811,
+              650,
+              873,
+              712
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              971,
+              301,
+              1019,
+              349
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              755,
+              116,
+              822,
+              183
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              225,
+              183,
+              281,
+              239
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1213,
+              346,
+              1264,
+              397
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              898,
+              58,
+              948,
+              108
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              268,
+              276,
+              319,
+              327
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              472,
+              692,
+              509,
+              729
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              786,
+              717,
+              843,
+              774
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              232,
+              26,
+              292,
+              86
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              512,
+              460,
+              564,
+              512
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              988,
+              602,
+              1046,
+              660
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              510,
+              176,
+              565,
+              231
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              646,
+              22,
+              680,
+              56
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1079,
+              724,
+              1138,
+              783
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              272,
+              723,
+              323,
+              774
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              192,
+              289,
+              248,
+              345
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1107,
+              617,
+              1148,
+              658
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              668,
+              557,
+              732,
+              621
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              211,
+              634,
+              272,
+              695
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              513,
+              588,
+              567,
+              642
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              353,
+              532,
+              406,
+              585
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              927,
+              170,
+              974,
+              217
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              470,
+              8,
+              529,
+              67
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              21,
+              68,
+              78,
+              125
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1188,
+              27,
+              1250,
+              89
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1108,
+              478,
+              1148,
+              518
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              427,
+              388,
+              468,
+              429
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1170,
+              572,
+              1234,
+              636
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              852,
+              301,
+              918,
+              367
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              175,
+              22,
+              227,
+              74
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              283,
+              652,
+              356,
+              725
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1207,
+              190,
+              1245,
+              228
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1114,
+              582,
+              1154,
+              622
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              569,
+              301,
+              630,
+              362
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              166,
+              455,
+              206,
+              495
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1105,
+              76,
+              1166,
+              137
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              348,
+              26,
+              392,
+              70
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1070,
+              286,
+              1137,
+              353
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              777,
+              757,
+              812,
+              792
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              163,
+              224,
+              215,
+              276
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              688,
+              71,
+              747,
+              130
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1170,
+              80,
+              1218,
+              128
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              397,
+              431,
+              459,
+              493
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1094,
+              255,
+              1136,
+              297
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              465,
+              473,
+              519,
+              527
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1066,
+              141,
+              1103,
+              178
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              981,
+              660,
+              1048,
+              727
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              861,
+              383,
+              913,
+              435
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "wally",
+            "bbox": [
+              964,
+              50,
+              1073,
+              208
+            ],
+            "kind": "target",
+            "similar": false,
+            "occlusion_estimate": 0.155,
+            "visible_estimate": 0.845
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1097,
+              343,
+              1154,
+              400
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              846,
+              735,
+              893,
+              782
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              813,
+              611,
+              857,
+              655
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              984,
+              734,
+              1038,
+              788
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              332,
+              557,
+              366,
+              591
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              304,
+              426,
+              363,
+              485
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              283,
+              595,
+              329,
+              641
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              672,
+              509,
+              728,
+              565
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              151,
+              662,
+              189,
+              700
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              215,
+              389,
+              265,
+              439
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              303,
+              65,
+              337,
+              99
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              719,
+              420,
+              756,
+              457
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              813,
+              500,
+              865,
+              552
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              233,
+              349,
+              278,
+              394
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              640,
+              258,
+              691,
+              309
+            ],
+            "kind": "distractor",
+            "similar": false
+          }
+        ],
+        "provenance": "procedural Python/OpenCV generator (offline benchmark)"
+      },
+      "sha256": "fb2450bdaee7ef39ae3607ac3a404b803078da4942907329aa8d257a8cbc5d84"
+    },
+    {
+      "sample_id": "demo02",
+      "name": "Multitud densa",
+      "seed": 777,
+      "n_distractors": 400,
+      "split": "demo",
+      "scene_id": "smp-demo02-scene",
+      "target_id": "smp-demo02-target",
+      "scene": "demo/demo_02_seed777.png",
+      "target": "demo/target_reference.png",
+      "labels": {
+        "schema": "wallyvision.synthetic.v1",
+        "seed": 777,
+        "image_width": 1280,
+        "image_height": 800,
+        "n_distractors": 400,
+        "n_targets": 1,
+        "absent": false,
+        "split": "demo",
+        "config": {
+          "occlusion": 0.35,
+          "rotation": true,
+          "lighting": 0.06,
+          "scale_variation": 0.25,
+          "noise": 2.0,
+          "blur": 0.35,
+          "similar_distractors": 0.2
+        },
+        "targets": [
+          {
+            "class": "wally",
+            "bbox": [
+              1065,
+              448,
+              1172,
+              602
+            ]
+          }
+        ],
+        "objects": [
+          {
+            "class": "distractor",
+            "bbox": [
+              818,
+              21,
+              864,
+              67
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              881,
+              168,
+              942,
+              229
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              799,
+              690,
+              856,
+              747
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              30,
+              212,
+              84,
+              266
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              858,
+              488,
+              909,
+              539
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1193,
+              191,
+              1260,
+              258
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              678,
+              216,
+              716,
+              254
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              564,
+              398,
+              617,
+              451
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              339,
+              502,
+              382,
+              545
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              925,
+              553,
+              977,
+              605
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              814,
+              354,
+              861,
+              401
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              277,
+              195,
+              329,
+              247
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              289,
+              341,
+              363,
+              415
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              28,
+              711,
+              73,
+              756
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1008,
+              577,
+              1067,
+              636
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              222,
+              320,
+              286,
+              384
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              643,
+              490,
+              693,
+              540
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              825,
+              622,
+              874,
+              671
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              190,
+              611,
+              243,
+              664
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1145,
+              563,
+              1199,
+              617
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              199,
+              441,
+              244,
+              486
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              630,
+              227,
+              671,
+              268
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              824,
+              551,
+              874,
+              601
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1196,
+              681,
+              1256,
+              741
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              636,
+              700,
+              680,
+              744
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              876,
+              586,
+              930,
+              640
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              335,
+              29,
+              384,
+              78
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              750,
+              687,
+              787,
+              724
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              46,
+              482,
+              107,
+              543
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              533,
+              197,
+              591,
+              255
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              300,
+              398,
+              361,
+              459
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              602,
+              17,
+              652,
+              67
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              387,
+              437,
+              438,
+              488
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              464,
+              373,
+              520,
+              429
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              284,
+              614,
+              327,
+              657
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1221,
+              263,
+              1268,
+              310
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              482,
+              615,
+              528,
+              661
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              518,
+              539,
+              559,
+              580
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              33,
+              412,
+              86,
+              465
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              796,
+              510,
+              843,
+              557
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              245,
+              136,
+              286,
+              177
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              206,
+              660,
+              268,
+              722
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              149,
+              691,
+              204,
+              746
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1118,
+              177,
+              1158,
+              217
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1042,
+              127,
+              1075,
+              160
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              384,
+              625,
+              445,
+              686
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1063,
+              426,
+              1126,
+              489
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              162,
+              547,
+              228,
+              613
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              928,
+              147,
+              966,
+              185
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              109,
+              477,
+              168,
+              536
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              791,
+              84,
+              830,
+              123
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              573,
+              658,
+              633,
+              718
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              710,
+              578,
+              777,
+              645
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              729,
+              490,
+              782,
+              543
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              656,
+              606,
+              700,
+              650
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              49,
+              61,
+              100,
+              112
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1030,
+              328,
+              1082,
+              380
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1051,
+              261,
+              1111,
+              321
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              305,
+              721,
+              340,
+              756
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              411,
+              511,
+              476,
+              576
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              869,
+              721,
+              918,
+              770
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              559,
+              721,
+              621,
+              783
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              296,
+              103,
+              352,
+              159
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1050,
+              700,
+              1102,
+              752
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              620,
+              432,
+              665,
+              477
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              378,
+              111,
+              445,
+              178
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              481,
+              164,
+              537,
+              220
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              836,
+              298,
+              880,
+              342
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              818,
+              441,
+              866,
+              489
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              924,
+              252,
+              989,
+              317
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1202,
+              598,
+              1242,
+              638
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              720,
+              537,
+              755,
+              572
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              783,
+              347,
+              822,
+              386
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              95,
+              371,
+              153,
+              429
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              104,
+              548,
+              171,
+              615
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              872,
+              373,
+              912,
+              413
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              80,
+              612,
+              125,
+              657
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              511,
+              283,
+              563,
+              335
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              215,
+              381,
+              274,
+              440
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              277,
+              32,
+              330,
+              85
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              511,
+              54,
+              559,
+              102
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              565,
+              560,
+              629,
+              624
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              713,
+              199,
+              754,
+              240
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              108,
+              237,
+              164,
+              293
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              341,
+              451,
+              395,
+              505
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              642,
+              199,
+              677,
+              234
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              195,
+              317,
+              239,
+              361
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              231,
+              250,
+              292,
+              311
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1088,
+              711,
+              1127,
+              750
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              912,
+              363,
+              973,
+              424
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              535,
+              102,
+              596,
+              163
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              29,
+              598,
+              64,
+              633
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              995,
+              375,
+              1042,
+              422
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              691,
+              150,
+              726,
+              185
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              464,
+              708,
+              518,
+              762
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              739,
+              259,
+              804,
+              324
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1103,
+              76,
+              1156,
+              129
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1023,
+              525,
+              1067,
+              569
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              894,
+              78,
+              944,
+              128
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              460,
+              555,
+              515,
+              610
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              83,
+              136,
+              120,
+              173
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              495,
+              215,
+              541,
+              261
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              181,
+              495,
+              244,
+              558
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              367,
+              554,
+              413,
+              600
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              355,
+              343,
+              406,
+              394
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              142,
+              389,
+              199,
+              446
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              766,
+              620,
+              811,
+              665
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1009,
+              174,
+              1063,
+              228
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              755,
+              137,
+              825,
+              207
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1047,
+              39,
+              1101,
+              93
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1048,
+              82,
+              1093,
+              127
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              40,
+              280,
+              111,
+              351
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1167,
+              367,
+              1224,
+              424
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1115,
+              308,
+              1181,
+              374
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              229,
+              199,
+              276,
+              246
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1116,
+              427,
+              1183,
+              494
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              431,
+              257,
+              485,
+              311
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              330,
+              625,
+              389,
+              684
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1204,
+              558,
+              1242,
+              596
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              430,
+              311,
+              489,
+              370
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              931,
+              517,
+              971,
+              557
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              152,
+              54,
+              220,
+              122
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              825,
+              64,
+              873,
+              112
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              548,
+              333,
+              617,
+              402
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              700,
+              392,
+              737,
+              429
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              609,
+              139,
+              666,
+              196
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              957,
+              310,
+              1015,
+              368
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              463,
+              464,
+              504,
+              505
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              430,
+              168,
+              486,
+              224
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              482,
+              516,
+              519,
+              553
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1157,
+              729,
+              1215,
+              787
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              718,
+              42,
+              764,
+              88
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              346,
+              126,
+              396,
+              176
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              693,
+              669,
+              739,
+              715
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              43,
+              166,
+              81,
+              204
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              927,
+              701,
+              993,
+              767
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              960,
+              435,
+              1026,
+              501
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              141,
+              316,
+              195,
+              370
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              264,
+              492,
+              335,
+              563
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              761,
+              379,
+              797,
+              415
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              993,
+              669,
+              1049,
+              725
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              602,
+              288,
+              653,
+              339
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              296,
+              147,
+              338,
+              189
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              462,
+              663,
+              515,
+              716
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              315,
+              240,
+              352,
+              277
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              395,
+              56,
+              461,
+              122
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1184,
+              39,
+              1242,
+              97
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              955,
+              68,
+              1021,
+              134
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              136,
+              135,
+              196,
+              195
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              840,
+              111,
+              900,
+              171
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1098,
+              616,
+              1162,
+              680
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              871,
+              48,
+              911,
+              88
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              951,
+              606,
+              1013,
+              668
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              105,
+              692,
+              152,
+              739
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              69,
+              735,
+              124,
+              790
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              705,
+              320,
+              744,
+              359
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1113,
+              542,
+              1157,
+              586
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1166,
+              112,
+              1211,
+              157
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              590,
+              606,
+              632,
+              648
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              613,
+              377,
+              663,
+              427
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              177,
+              249,
+              229,
+              301
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1120,
+              238,
+              1184,
+              302
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1163,
+              201,
+              1211,
+              249
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              695,
+              643,
+              729,
+              677
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              245,
+              457,
+              293,
+              505
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              427,
+              10,
+              474,
+              57
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              171,
+              108,
+              208,
+              145
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              982,
+              250,
+              1031,
+              299
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              661,
+              47,
+              722,
+              108
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              591,
+              253,
+              633,
+              295
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              135,
+              10,
+              192,
+              67
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              919,
+              11,
+              983,
+              75
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              586,
+              509,
+              645,
+              568
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              111,
+              70,
+              161,
+              120
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1202,
+              461,
+              1259,
+              518
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              697,
+              715,
+              752,
+              770
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              15,
+              647,
+              64,
+              696
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              777,
+              442,
+              823,
+              488
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              820,
+              237,
+              874,
+              291
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              554,
+              154,
+              599,
+              199
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              924,
+              657,
+              983,
+              716
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              434,
+              615,
+              482,
+              663
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              725,
+              100,
+              774,
+              149
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              375,
+              79,
+              410,
+              114
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1112,
+              9,
+              1169,
+              66
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              228,
+              84,
+              279,
+              135
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1110,
+              388,
+              1163,
+              441
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              258,
+              552,
+              319,
+              613
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              216,
+              38,
+              254,
+              76
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1149,
+              479,
+              1199,
+              529
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              718,
+              430,
+              771,
+              483
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              366,
+              675,
+              412,
+              721
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              382,
+              200,
+              427,
+              245
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              737,
+              281,
+              798,
+              342
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1012,
+              418,
+              1074,
+              480
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              93,
+              520,
+              134,
+              561
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              833,
+              172,
+              891,
+              230
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1148,
+              609,
+              1212,
+              673
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              753,
+              205,
+              796,
+              248
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              610,
+              75,
+              658,
+              123
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              76,
+              139,
+              148,
+              211
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1056,
+              201,
+              1117,
+              262
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              460,
+              229,
+              497,
+              266
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              124,
+              621,
+              190,
+              687
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              313,
+              279,
+              372,
+              338
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1149,
+              690,
+              1198,
+              739
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1043,
+              663,
+              1081,
+              701
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1191,
+              288,
+              1230,
+              327
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              876,
+              316,
+              933,
+              373
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              47,
+              375,
+              95,
+              423
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              630,
+              656,
+              670,
+              696
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              974,
+              157,
+              1013,
+              196
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              871,
+              541,
+              926,
+              596
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              521,
+              234,
+              583,
+              296
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1208,
+              731,
+              1249,
+              772
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              825,
+              218,
+              859,
+              252
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              713,
+              576,
+              777,
+              640
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              345,
+              721,
+              395,
+              771
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              566,
+              62,
+              611,
+              107
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              648,
+              308,
+              695,
+              355
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1185,
+              422,
+              1221,
+              458
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              506,
+              424,
+              563,
+              481
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              980,
+              211,
+              1016,
+              247
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              219,
+              750,
+              257,
+              788
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              18,
+              8,
+              78,
+              68
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1210,
+              147,
+              1255,
+              192
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              596,
+              561,
+              651,
+              616
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1067,
+              396,
+              1113,
+              442
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              527,
+              607,
+              595,
+              675
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              89,
+              420,
+              148,
+              479
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              798,
+              741,
+              845,
+              788
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              370,
+              277,
+              432,
+              339
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              404,
+              358,
+              456,
+              410
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              487,
+              98,
+              538,
+              149
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              503,
+              327,
+              549,
+              373
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              873,
+              631,
+              923,
+              681
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              248,
+              381,
+              305,
+              438
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              51,
+              529,
+              94,
+              572
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              546,
+              660,
+              587,
+              701
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              232,
+              705,
+              273,
+              746
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              367,
+              390,
+              411,
+              434
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              599,
+              330,
+              646,
+              377
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              643,
+              532,
+              696,
+              585
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              979,
+              739,
+              1032,
+              792
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              874,
+              224,
+              930,
+              280
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1085,
+              128,
+              1133,
+              176
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              435,
+              179,
+              492,
+              236
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              244,
+              617,
+              294,
+              667
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              47,
+              389,
+              99,
+              441
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              357,
+              86,
+              424,
+              153
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              922,
+              381,
+              994,
+              453
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              881,
+              424,
+              925,
+              468
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              84,
+              195,
+              123,
+              234
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              918,
+              214,
+              969,
+              265
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1054,
+              561,
+              1099,
+              606
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1078,
+              348,
+              1122,
+              392
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              92,
+              129,
+              155,
+              192
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              978,
+              299,
+              1049,
+              370
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              177,
+              185,
+              226,
+              234
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1145,
+              534,
+              1177,
+              566
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1196,
+              511,
+              1246,
+              561
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              425,
+              710,
+              473,
+              758
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              529,
+              218,
+              583,
+              272
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              709,
+              119,
+              772,
+              182
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              982,
+              38,
+              1027,
+              83
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              58,
+              134,
+              114,
+              190
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              767,
+              23,
+              822,
+              78
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              49,
+              335,
+              93,
+              379
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              608,
+              738,
+              656,
+              786
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              638,
+              680,
+              705,
+              747
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              289,
+              649,
+              325,
+              685
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              537,
+              479,
+              589,
+              531
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              115,
+              655,
+              177,
+              717
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              414,
+              407,
+              456,
+              449
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              888,
+              136,
+              931,
+              179
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              494,
+              77,
+              554,
+              137
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              70,
+              542,
+              131,
+              603
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              464,
+              349,
+              535,
+              420
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1225,
+              82,
+              1269,
+              126
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              374,
+              156,
+              438,
+              220
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              368,
+              30,
+              434,
+              96
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              773,
+              553,
+              825,
+              605
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1075,
+              680,
+              1140,
+              745
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              509,
+              725,
+              553,
+              769
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              167,
+              357,
+              212,
+              402
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1143,
+              157,
+              1195,
+              209
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              702,
+              276,
+              750,
+              324
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              880,
+              466,
+              938,
+              524
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              155,
+              747,
+              197,
+              789
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              930,
+              643,
+              992,
+              705
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              557,
+              244,
+              615,
+              302
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              586,
+              203,
+              635,
+              252
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              615,
+              329,
+              678,
+              392
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              348,
+              229,
+              409,
+              290
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              436,
+              116,
+              492,
+              172
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              974,
+              549,
+              1010,
+              585
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              164,
+              317,
+              224,
+              377
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              788,
+              650,
+              841,
+              703
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              363,
+              617,
+              408,
+              662
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              456,
+              92,
+              491,
+              127
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              413,
+              143,
+              482,
+              212
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1157,
+              436,
+              1205,
+              484
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              131,
+              603,
+              186,
+              658
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              970,
+              100,
+              1031,
+              161
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              710,
+              568,
+              770,
+              628
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              411,
+              557,
+              450,
+              596
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              772,
+              409,
+              810,
+              447
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1165,
+              610,
+              1228,
+              673
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              627,
+              473,
+              696,
+              542
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              418,
+              491,
+              457,
+              530
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1085,
+              82,
+              1145,
+              142
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              15,
+              465,
+              62,
+              512
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              953,
+              289,
+              1002,
+              338
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1158,
+              60,
+              1227,
+              129
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1196,
+              333,
+              1259,
+              396
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              913,
+              168,
+              981,
+              236
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              475,
+              263,
+              516,
+              304
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              66,
+              9,
+              112,
+              55
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              977,
+              493,
+              1029,
+              545
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              617,
+              699,
+              674,
+              756
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              242,
+              352,
+              299,
+              409
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              819,
+              731,
+              873,
+              785
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              37,
+              361,
+              101,
+              425
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              798,
+              311,
+              834,
+              347
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              378,
+              478,
+              430,
+              530
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              135,
+              443,
+              177,
+              485
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              851,
+              690,
+              891,
+              730
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              550,
+              90,
+              617,
+              157
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              584,
+              686,
+              648,
+              750
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              130,
+              180,
+              178,
+              228
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1216,
+              633,
+              1265,
+              682
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              582,
+              357,
+              632,
+              407
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1097,
+              579,
+              1145,
+              627
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              941,
+              431,
+              981,
+              471
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              595,
+              551,
+              643,
+              599
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              908,
+              729,
+              943,
+              764
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1118,
+              285,
+              1161,
+              328
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1021,
+              240,
+              1063,
+              282
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              403,
+              609,
+              462,
+              668
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              373,
+              281,
+              438,
+              346
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              38,
+              726,
+              94,
+              782
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              564,
+              15,
+              606,
+              57
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              310,
+              461,
+              353,
+              504
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              911,
+              173,
+              964,
+              226
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              178,
+              168,
+              250,
+              240
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              586,
+              612,
+              653,
+              679
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              934,
+              592,
+              981,
+              639
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1113,
+              745,
+              1155,
+              787
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              668,
+              434,
+              718,
+              484
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              592,
+              272,
+              646,
+              326
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              172,
+              183,
+              221,
+              232
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              625,
+              534,
+              677,
+              586
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              683,
+              102,
+              726,
+              145
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              327,
+              185,
+              382,
+              240
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1121,
+              208,
+              1179,
+              266
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              528,
+              385,
+              575,
+              432
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              537,
+              287,
+              592,
+              342
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              826,
+              479,
+              867,
+              520
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              316,
+              546,
+              364,
+              594
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              494,
+              595,
+              561,
+              662
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "wally",
+            "bbox": [
+              1065,
+              448,
+              1172,
+              602
+            ],
+            "kind": "target",
+            "similar": false,
+            "occlusion_estimate": 0.456,
+            "visible_estimate": 0.544
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              511,
+              573,
+              552,
+              614
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              200,
+              139,
+              240,
+              179
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1054,
+              332,
+              1100,
+              378
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              223,
+              563,
+              261,
+              601
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1164,
+              149,
+              1217,
+              202
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              396,
+              246,
+              442,
+              292
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              653,
+              155,
+              687,
+              189
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              892,
+              276,
+              941,
+              325
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              429,
+              677,
+              471,
+              719
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1024,
+              255,
+              1078,
+              309
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              133,
+              284,
+              174,
+              325
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              310,
+              586,
+              345,
+              621
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              83,
+              654,
+              127,
+              698
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              340,
+              666,
+              377,
+              703
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1060,
+              167,
+              1102,
+              209
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              666,
+              491,
+              716,
+              541
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              723,
+              634,
+              755,
+              666
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              983,
+              495,
+              1042,
+              554
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              504,
+              466,
+              548,
+              510
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              224,
+              352,
+              276,
+              404
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              968,
+              69,
+              1015,
+              116
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              18,
+              375,
+              53,
+              410
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              15,
+              472,
+              60,
+              517
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              471,
+              40,
+              517,
+              86
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              422,
+              118,
+              474,
+              170
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              955,
+              692,
+              1013,
+              750
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              422,
+              316,
+              462,
+              356
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              277,
+              9,
+              312,
+              44
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              505,
+              490,
+              562,
+              547
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              812,
+              391,
+              855,
+              434
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              91,
+              470,
+              150,
+              529
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              95,
+              288,
+              139,
+              332
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              273,
+              681,
+              306,
+              714
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              625,
+              128,
+              684,
+              187
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1206,
+              235,
+              1256,
+              285
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              256,
+              741,
+              301,
+              786
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              54,
+              453,
+              90,
+              489
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              336,
+              70,
+              372,
+              106
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1030,
+              489,
+              1068,
+              527
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              639,
+              93,
+              688,
+              142
+            ],
+            "kind": "distractor",
+            "similar": false
+          }
+        ],
+        "provenance": "procedural Python/OpenCV generator (offline benchmark)"
+      },
+      "sha256": "1f87d18c70bf7da3ed2f61318338c30079eb112a1d5fef4725eccb48c7f392f0"
+    },
+    {
+      "sample_id": "demo03",
+      "name": "Escena nocturna controlada",
+      "seed": 2026,
+      "n_distractors": 120,
+      "split": "demo",
+      "scene_id": "smp-demo03-scene",
+      "target_id": "smp-demo03-target",
+      "scene": "demo/demo_03_seed2026.png",
+      "target": "demo/target_reference.png",
+      "labels": {
+        "schema": "wallyvision.synthetic.v1",
+        "seed": 2026,
+        "image_width": 1280,
+        "image_height": 800,
+        "n_distractors": 120,
+        "n_targets": 1,
+        "absent": false,
+        "split": "demo",
+        "config": {
+          "occlusion": 0.35,
+          "rotation": true,
+          "lighting": 0.06,
+          "scale_variation": 0.25,
+          "noise": 2.0,
+          "blur": 0.35,
+          "similar_distractors": 0.2
+        },
+        "targets": [
+          {
+            "class": "wally",
+            "bbox": [
+              622,
+              280,
+              732,
+              439
+            ]
+          }
+        ],
+        "objects": [
+          {
+            "class": "distractor",
+            "bbox": [
+              946,
+              543,
+              989,
+              586
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1150,
+              687,
+              1216,
+              753
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              538,
+              471,
+              602,
+              535
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              406,
+              429,
+              468,
+              491
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1127,
+              282,
+              1171,
+              326
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1015,
+              714,
+              1074,
+              773
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              335,
+              146,
+              382,
+              193
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              778,
+              22,
+              820,
+              64
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              982,
+              343,
+              1040,
+              401
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              696,
+              477,
+              737,
+              518
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1123,
+              57,
+              1174,
+              108
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              455,
+              537,
+              492,
+              574
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              632,
+              199,
+              676,
+              243
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1087,
+              545,
+              1138,
+              596
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              843,
+              566,
+              909,
+              632
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1180,
+              559,
+              1221,
+              600
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1146,
+              143,
+              1200,
+              197
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              225,
+              526,
+              275,
+              576
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              534,
+              432,
+              573,
+              471
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              725,
+              330,
+              784,
+              389
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              955,
+              444,
+              1004,
+              493
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              737,
+              67,
+              800,
+              130
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              616,
+              434,
+              681,
+              499
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              259,
+              129,
+              312,
+              182
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              858,
+              401,
+              902,
+              445
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1116,
+              708,
+              1153,
+              745
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              652,
+              149,
+              704,
+              201
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              551,
+              356,
+              617,
+              422
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              127,
+              235,
+              179,
+              287
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              743,
+              478,
+              805,
+              540
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1000,
+              13,
+              1040,
+              53
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              771,
+              567,
+              821,
+              617
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              99,
+              410,
+              154,
+              465
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              805,
+              349,
+              852,
+              396
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              282,
+              405,
+              324,
+              447
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              357,
+              536,
+              431,
+              610
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1097,
+              165,
+              1133,
+              201
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              625,
+              671,
+              682,
+              728
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1206,
+              361,
+              1262,
+              417
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1018,
+              420,
+              1068,
+              470
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              324,
+              460,
+              383,
+              519
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              918,
+              277,
+              954,
+              313
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              946,
+              656,
+              983,
+              693
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              729,
+              671,
+              788,
+              730
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              857,
+              495,
+              910,
+              548
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1062,
+              291,
+              1125,
+              354
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              957,
+              219,
+              1001,
+              263
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              65,
+              285,
+              114,
+              334
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              990,
+              269,
+              1034,
+              313
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1199,
+              63,
+              1256,
+              120
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              619,
+              502,
+              679,
+              562
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              167,
+              583,
+              222,
+              638
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              67,
+              482,
+              139,
+              554
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1008,
+              147,
+              1055,
+              194
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              319,
+              629,
+              374,
+              684
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              293,
+              281,
+              355,
+              343
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              323,
+              431,
+              357,
+              465
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              841,
+              166,
+              899,
+              224
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              65,
+              175,
+              121,
+              231
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              468,
+              685,
+              525,
+              742
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              910,
+              580,
+              953,
+              623
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              360,
+              216,
+              408,
+              264
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              558,
+              302,
+              619,
+              363
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1154,
+              235,
+              1196,
+              277
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              169,
+              480,
+              212,
+              523
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              93,
+              79,
+              133,
+              119
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              62,
+              115,
+              110,
+              163
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              503,
+              337,
+              563,
+              397
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              906,
+              201,
+              958,
+              253
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              77,
+              550,
+              124,
+              597
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              452,
+              608,
+              516,
+              672
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              530,
+              179,
+              591,
+              240
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              736,
+              718,
+              787,
+              769
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              194,
+              180,
+              254,
+              240
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1129,
+              658,
+              1176,
+              705
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              504,
+              40,
+              556,
+              92
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              698,
+              417,
+              736,
+              455
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              506,
+              493,
+              546,
+              533
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1027,
+              652,
+              1062,
+              687
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              495,
+              126,
+              550,
+              181
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              29,
+              37,
+              72,
+              80
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              146,
+              138,
+              206,
+              198
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              788,
+              656,
+              848,
+              716
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              617,
+              264,
+              686,
+              333
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              426,
+              226,
+              465,
+              265
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              796,
+              139,
+              833,
+              176
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              782,
+              718,
+              847,
+              783
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              408,
+              315,
+              446,
+              353
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              82,
+              618,
+              117,
+              653
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1044,
+              366,
+              1100,
+              422
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              753,
+              257,
+              805,
+              309
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1058,
+              202,
+              1107,
+              251
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1064,
+              649,
+              1112,
+              697
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              378,
+              135,
+              438,
+              195
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1027,
+              70,
+              1084,
+              127
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1081,
+              262,
+              1120,
+              301
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              217,
+              719,
+              263,
+              765
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              882,
+              637,
+              938,
+              693
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              523,
+              547,
+              567,
+              591
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              259,
+              684,
+              317,
+              742
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              889,
+              704,
+              926,
+              741
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              28,
+              376,
+              92,
+              440
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              622,
+              734,
+              677,
+              789
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1113,
+              475,
+              1184,
+              546
+            ],
+            "kind": "distractor",
+            "similar": true
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              555,
+              662,
+              598,
+              705
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              308,
+              8,
+              358,
+              58
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              612,
+              39,
+              671,
+              98
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              197,
+              291,
+              233,
+              327
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "wally",
+            "bbox": [
+              622,
+              280,
+              732,
+              439
+            ],
+            "kind": "target",
+            "similar": false,
+            "occlusion_estimate": 0.152,
+            "visible_estimate": 0.848
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1151,
+              364,
+              1198,
+              411
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              807,
+              265,
+              858,
+              316
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1227,
+              146,
+              1272,
+              191
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              537,
+              702,
+              595,
+              760
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1074,
+              429,
+              1132,
+              487
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              886,
+              71,
+              936,
+              121
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              173,
+              659,
+              220,
+              706
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              1233,
+              48,
+              1266,
+              81
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              736,
+              132,
+              786,
+              182
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              26,
+              132,
+              63,
+              169
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              278,
+              211,
+              332,
+              265
+            ],
+            "kind": "distractor",
+            "similar": false
+          },
+          {
+            "class": "distractor",
+            "bbox": [
+              191,
+              414,
+              235,
+              458
+            ],
+            "kind": "distractor",
+            "similar": false
+          }
+        ],
+        "provenance": "procedural Python/OpenCV generator (offline benchmark)"
+      },
+      "sha256": "84d90d3656ea812a31d1e2e3e223ee3f988639de06cd79c170a5b0ababba53f9"
+    }
+  ]
+}
